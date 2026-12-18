@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "code": "de",
+    "name": "Deutsch",
+    "locale": "de-DE",
+    "datetime_format": "d.m.Y, H:i:s \\U\\h\\r",
+    "_info": "Platzhalter in {geschweiften Klammern} beibehalten. Die Reihenfolge der Antwortoptionen muss zum 'correct'-Index DIESER Datei passen."
+  },
+  "ui": {
+    "default_title": "CyberAdvent – Knack den Code, nicht Ihre Sicherheit!",
+    "default_subtitle": "{count} Türchen. {count} Cyber-Missionen. Jeden Tag ein Stück sicherer.",
+    "nav_calendar": "Kalender",
+    "nav_info": "So funktioniert's & Teilnahmebedingungen",
+    "lang_label": "Sprache",
+    "winners_title": "Ausgewählte Lose",
+    "winners_intro": "Folgende Losnummern wurden ausgewählt:",
+    "winners_contact": "Ist Ihre Losnummer dabei? Dann kontaktieren Sie bitte {contact}, um Ihr Los zu verifizieren und Ihren Gewinn ggf. abzuholen. Halten Sie dazu Losnummer, Ziehungszeit und Prüfziffer bereit.",
+    "winners_deadline": "Bitte melden Sie sich bis {deadline}.",
+    "winners_collected": "abgeholt",
+    "back_to_calendar": "Zurück zum Kalender",
+    "winners_teaser": "{n} Lose wurden bereits ausgewählt.",
+    "winners_teaser_sub": "Ist Ihre Losnummer dabei? Zur Liste der ausgewählten Lose.",
+    "info_teaser_sub": "Ablauf, Fragen & Antworten, Datenschutz und alle Regeln auf einen Blick.",
+    "winners_none": "Bisher wurden noch keine Lose ausgewählt.",
+    "winners_none_sub": "Schauen Sie später wieder vorbei – ausgewählte Losnummern erscheinen hier.",
+    "today_all": "Vorschau: alle {count} Elemente sind zum Testen freigeschaltet.",
+    "today_before": "Der Kalender startet am {date}. Bis dahin bleiben alle Türchen verschlossen.",
+    "today_after": "Der Kalender ist beendet. Alle Türchen können Sie weiterhin zum Nachlesen öffnen.",
+    "today_running": "Heute wartet Nummer {n} auf Sie!",
+    "today_open_all": "Alle Elemente sind bis zum {date} spielbar.",
+    "locked_toast": "Geduld! Nummer {n} öffnet sich am {date}.",
+    "locked_soon": "Noch ein bisschen Geduld!",
+    "door_label": "Nummer {n} – {state}",
+    "door_locked": "noch verschlossen",
+    "door_today": "heute verfügbar",
+    "door_drawn": "Los auf diesem Gerät bereits gezogen",
+    "door_past": "vergangen, zum Nachlesen",
+    "ribbon_today": "Heute",
+    "ribbon_drawn": "Los",
+    "item": "Cyber-Mission {n}",
+    "example_title": "Praxisbeispiel",
+    "quiz_title": "Mini-Quiz",
+    "poll_title": "Kurze Frage",
+    "tip_title": "Sicherheitstipp",
+    "close": "Schließen",
+    "correct": "Richtig!",
+    "wrong": "Leider nicht ganz richtig. Lesen Sie den Text und das Praxisbeispiel noch einmal in Ruhe – Sie können es gleich erneut versuchen!",
+    "past_note": "Diese Mission ist vorbei – die Lösung steht zum Nachlesen bereit. Ein Los gibt es nur am jeweiligen Tag.",
+    "already_drawn": "Für heute wurde auf diesem Gerät bereits ein Los gezogen. Pro Person und Tag ist ein Los zulässig.",
+    "already_drawn_max": "Für heute wurden auf diesem Gerät bereits {n} Lose gezogen – mehr sind pro Gerät und Tag nicht vorgesehen. Pro Person und Tag zählt ein Los.",
+    "consent": "Mit dem Ziehen eines Loses bestätigen Sie, dass Sie zur berechtigten Institution gehören, und akzeptieren die Teilnahmebedingungen (Version {v}).",
+    "countdown_title": "Ihr Los wird gezogen …",
+    "draw_failed": "Die Ziehung konnte nicht abgeschlossen werden.",
+    "mission_done": "Mission erfüllt!",
+    "los_title": "Mission erfüllt! Ihr Los wurde gezogen!",
+    "los_nr": "Losnummer",
+    "los_time": "Ziehungszeit",
+    "los_check": "Prüfziffer",
+    "los_test": "Testlos – im Gewinnspiel ungültig",
+    "los_warning": "Wichtig: Dieses Los wird Ihnen nur jetzt und nie wieder angezeigt. Ein Gewinn kann nur mit Losnummer, Ziehungszeit und Prüfziffer verifiziert werden. Speichern Sie das Los jetzt als PDF oder drucken Sie es aus. Halten Sie die Prüfziffer geheim.",
+    "btn_pdf": "Los als PDF speichern",
+    "btn_print": "Drucken",
+    "btn_done": "Fertig – schließen",
+    "saved": "Gespeichert. Bewahren Sie das Los gut auf – es wird nie wieder angezeigt.",
+    "close_confirm": "Ihr Los wurde noch nicht gespeichert!\n\nLosnummer: {nr}\nZiehungszeit: {time}\nPrüfziffer: {check}\n\nEs wird Ihnen nach dem Schließen NIE WIEDER angezeigt. Ohne diese Angaben kann ein Gewinn nicht verifiziert werden.\n\nTrotzdem schließen?",
+    "pdf_heading": "Ihr Los",
+    "pdf_item": "Nummer {n}: {title}",
+    "pdf_warning": "Wichtig: Dieses Los wird nur einmal angezeigt. Ein Gewinn kann nur mit Losnummer, Ziehungszeit und Prüfziffer verifiziert werden. Halten Sie die Prüfziffer geheim.",
+    "pdf_contact": "Kontakt: {contact}",
+    "pdf_published": "Ausgewählte Losnummern werden auf der CyberAdvent-Seite veröffentlicht.",
+    "pdf_created": "Erstellt am {date} · Bitte sicher aufbewahren.",
+    "pdf_test": "TESTLOS aus dem Vorschaumodus – ungültig",
+    "pdf_toast": "PDF wurde erstellt – bitte im Download-Ordner prüfen.",
+    "net_error": "Verbindung zum Server fehlgeschlagen. Bitte prüfen Sie Ihre Internetverbindung.",
+    "unknown_error": "Unbekannter Fehler",
+    "sound_on": "Ton an",
+    "sound_off": "Ton aus",
+    "info_title": "Willkommen zur CyberAdvent-Challenge!",
+    "info_lead": "{count} Cyber-Missionen und jede Menge Wissen rund um Ihre digitale Sicherheit. Öffnen Sie Ihr Türchen, lesen Sie die Mission und lösen Sie die Aufgabe.",
+    "info_lead_prize": " Jede richtige Antwort bringt Ihnen ein Los für die Verlosung!",
+    "info_hint": "Keine Registrierung, keine Cookies, kein Name, keine E-Mail-Adresse.",
+    "faq_how_q": "Wie funktioniert das Spiel?",
+    "faq_how_a": "Öffnen Sie das Türchen des Tages, lesen Sie die kurze Cyber-Mission und beantworten Sie die Frage. Bei einer falschen Antwort können Sie es einfach erneut versuchen.",
+    "faq_how_prize": " Bei richtiger Antwort wird nach einem Countdown von {delay} Sekunden Ihr Los gezogen: Sie erhalten eine Losnummer, die Ziehungszeit und eine geheime Prüfziffer.",
+    "faq_when_q": "Wann öffnen sich die Türchen?",
+    "faq_when_daily": "Vom {start} bis {end} öffnet sich täglich ein neues Türchen – maßgeblich ist die Serverzeit ({tz}). Ein Los gibt es nur am jeweiligen Tag. Vergangene Türchen können Sie weiterhin zum Nachlesen öffnen.",
+    "faq_when_all": "Alle Elemente sind vom {start} bis {end} spielbar – maßgeblich ist die Serverzeit ({tz}).",
+    "faq_once_q": "Wichtig: Ihr Los wird nur einmal angezeigt",
+    "faq_once_a": "Speichern Sie Ihr Los sofort als PDF oder drucken Sie es aus. Es wird Ihnen nie wieder angezeigt – auch nicht auf Nachfrage. Ein Gewinn kann nur mit Losnummer, Ziehungszeit und Prüfziffer verifiziert werden.",
+    "faq_prize_q": "Was kann ich gewinnen?",
+    "faq_result_q": "Wie erfahre ich, ob mein Los ausgewählt wurde?",
+    "faq_result_a": "Die Lose werden von der Institution ausgewählt und oben auf dieser Seite mit Losnummer veröffentlicht. Ist Ihre Nummer dabei, kontaktieren Sie {contact}, um Ihr Los zu verifizieren und Ihren Gewinn ggf. abzuholen.",
+    "faq_result_deadline": " Bitte melden Sie sich bis {deadline}.",
+    "faq_noprize_q": "Gibt es ein Gewinnspiel?",
+    "faq_noprize_a": "Diesmal ist keine Verlosung vorgesehen – CyberAdvent ist ein Lernspiel.",
+    "faq_who_q": "Wer darf teilnehmen?",
+    "faq_who_a": "Teilnehmen dürfen die Beschäftigten der Institution {institution}. Die Teilnahme ist freiwillig – auch am Wochenende und auf privaten Geräten.",
+    "faq_who_prize": " Mit dem Ziehen eines Loses bestätigen Sie, dass Sie zur berechtigten Institution gehören und die Teilnahmebedingungen akzeptieren.",
+    "faq_fair_q": "Welche Fair-Play-Regeln gelten?",
+    "faq_fair_a": "Bitte spielen Sie fair: ein Los pro Person und Tag, keine automatisierten Zugriffe, keine Manipulationsversuche, keine Ausnutzung von Sicherheitslücken. Mehrfachlose derselben Person für denselben Tag können ausgeschlossen werden. Gefundene Schwachstellen bitte vertraulich an den Ansprechpartner melden.",
+    "faq_contact_q": "Wer ist mein Ansprechpartner?",
+    "faq_notes_q": "Hinweise der Institution",
+    "faq_data_q": "Welche Daten werden gespeichert?",
+    "faq_data_a": "Keine Cookies, keine Tracking- oder Analysedienste, keine Teilnehmerkennung. Gespeichert werden je gezogenem Los nur Losnummer, Ziehungszeit, Prüfziffer, Türchen und Version der Teilnahmebedingungen, außerdem anonyme Spielereignisse für die Statistik. Zum Missbrauchsschutz werden kurzlebige, gehashte Zähler je IP-Adresse verwendet.",
+    "faq_data_ref": " Falls Ihr Browser ihn übermittelt, wird außerdem der Hostname der Seite gespeichert, über die Sie gekommen sind.",
+    "faq_data_marker": " In Ihrem Browser wird lokal vermerkt, für welche Tage auf diesem Gerät bereits ein Los gezogen wurde (keine personenbezogenen Daten, wird nicht übertragen).",
+    "faq_data_more": " Unabhängig davon kann der Webhoster eigene Zugriffsprotokolle führen. Details:",
+    "privacy": "Datenschutzerklärung",
+    "imprint": "Impressum",
+    "rules_title": "Spiel- und Teilnahmebedingungen (Version {v})",
+    "rules_link": "Teilnahmebedingungen",
+    "footer_contact": "Ansprechpartner",
+    "no_cookies": "Keine Cookies · Kein Tracking",
+    "logo_left": "Logo",
+    "logo_right": "Logo {institution}",
+    "logo_footer": "Logo im Footer – {institution}",
+    "test_banner": "TESTMODUS – Vorschau / Keine gültigen Gewinnspiellose",
+    "test_date": "Simuliertes Datum",
+    "test_set": "Setzen",
+    "test_real": "Echtes Datum",
+    "test_all": "Alle Elemente",
+    "test_marker": "Gerätemerker löschen",
+    "test_reset": "Testdaten löschen",
+    "test_back": "Dashboard",
+    "test_info": "Datum: {date} ({kind}) · {mode}",
+    "test_simulated": "simuliert",
+    "test_realdate": "echt",
+    "test_mode_all": "alle Elemente freigeschaltet",
+    "test_mode_rules": "Datumsregeln aktiv",
+    "test_updated": "Vorschau aktualisiert",
+    "test_marker_cleared": "Gerätemerker gelöscht – Sie können erneut Lose ziehen.",
+    "test_reset_confirm": "Alle Testlose, Testgewinner, Testereignisse und Teststatistiken löschen?",
+    "test_reset_done": "Testdaten gelöscht",
+    "test_choose_date": "Bitte Datum wählen",
+    "err_locked": "Geduld! Dieses Türchen ist noch nicht geöffnet.",
+    "err_inactive": "Diese Mission kann heute nicht gelöst werden.",
+    "err_rate": "Zu viele Anfragen von diesem Netzwerk. Bitte später erneut versuchen oder an den Ansprechpartner wenden.",
+    "err_too_early": "Die Ziehung läuft noch – bitte kurz warten.",
+    "err_expired": "Die Ziehung ist abgelaufen. Bitte beantworten Sie die Frage erneut.",
+    "err_used": "Für diese Antwort wurde bereits ein Los gezogen.",
+    "err_ticket": "Ungültiges Ziehungsticket.",
+    "err_noprize": "Derzeit findet keine Verlosung statt.",
+    "err_error": "Ungültige Anfrage."
+  },
+  "rules_template": "## CyberAdvent – Spiel- und Teilnahmebedingungen\n\n### 1. Teilnahmeberechtigung\nTeilnehmen dürfen ausschließlich Mitarbeiterinnen und Mitarbeiter der Institution {INSTITUTION}.\nDie Teilnahme ist freiwillig und erfordert keine Registrierung.\n\n### 2. Spielzeitraum\nDas Spiel findet vom {START} bis {END} statt.\nJedes Element kann nur an seinem Tag gespielt werden (sofern nicht alle gleichzeitig geöffnet sind). Maßgeblich ist die Serverzeit (Europe/Berlin). Vergangene Elemente können zum Nachlesen geöffnet werden, ein Los gibt es dafür nicht.\n\n### 3. Wochenenden und private Geräte\nDie Teilnahme ist auch an Samstagen, Sonntagen und außerhalb der Arbeitszeit möglich. Der Link darf an die private E-Mail-Adresse gesendet und auf privaten Geräten genutzt werden.\n\n### 4. Lose\nWer die Frage des Tages richtig beantwortet, erhält ein Los mit Losnummer, Ziehungszeit und Prüfziffer.\n**Pro Person und Tag ist nur ein Los zulässig.** Mehrere Lose derselben Person für denselben Tag können ausgeschlossen werden.\n**Das Los wird nur einmal angezeigt.** Teilnehmende sind selbst dafür verantwortlich, es als PDF zu speichern oder auszudrucken. Verlorene Lose können nicht ersetzt werden.\n\n### 5. Fair Play\nAlle Teilnehmenden verpflichten sich zu fairem Spielverhalten. Nicht erlaubt sind insbesondere:\n- Automatisierte Massenzugriffe\n- Gezielte Manipulationsversuche\n- Technische Umgehung der Spielregeln\n- Mehrfachlose derselben Person für denselben Tag\n- Gezielte Ausnutzung von Sicherheitslücken\nNormale Seitenaktualisierungen, falsche Antworten oder technische Probleme gelten nicht automatisch als Manipulationsversuch.\n\n### 6. Auswahl\nDie Institution wählt aus allen gezogenen Losen aus. Die Losnummern der ausgewählten Lose werden auf der CyberAdvent-Seite veröffentlicht.\n\n### 7. Verifizierung und Abholung\nInhaber ausgewählter Lose melden sich beim genannten Ansprechpartner. Das Los wird nur gegen Vorlage von Losnummer, Ziehungszeit und Prüfziffer verifiziert (z. B. als PDF oder Ausdruck). Die Prüfziffer ist geheim zu halten.\nDie Institution kann die Teilnahmeberechtigung (Beschäftigteneigenschaft) prüfen. Nicht innerhalb der veröffentlichten Frist gemeldete Gewinne können anderweitig vergeben werden.\n\n### 8. Datenschutz\nDie Anwendung verwendet keine Cookies, keine Trackingdienste und keine Teilnehmerkennung. Gespeichert werden je Los nur Losnummer, Ziehungszeit, Prüfziffer und Element sowie anonyme Spielereignisse.\nWeitere Informationen stehen in der Datenschutzerklärung.\n\n### 9. Ansprechpartner\nBei Fragen oder Problemen: {CONTACT}\n",
+  "items": [
+    {
+      "icon": "🤖",
+      "title": "KI in der Verwaltung",
+      "text": "Künstliche Intelligenz kann Texte zusammenfassen, Diktate verschriftlichen, Entwürfe formulieren oder Fragen von Bürgerinnen und Bürgern beantworten. Sie unterstützt – die Entscheidung bleibt beim Menschen.",
+      "example_title": "Was heißt das für meine Arbeit?",
+      "example": "KI kann Routinearbeit abnehmen, z. B. Protokollentwürfe oder Recherchen. Verwende dafür ausschließlich die für deine Verwaltung freigegebenen KI-Tools. Ergebnisse immer prüfen!",
+      "question": "Wer trägt die Verantwortung für einen mit KI erstellten Text?",
+      "options": [
+        "Die KI",
+        "Der Hersteller der Software",
+        "Die Person, die den Text verwendet"
+      ],
+      "correct": 2,
+      "explanation": "Eine KI ist ein Werkzeug. Wer einen mit KI erstellten Text übernimmt, weitergibt oder unterschreibt, ist für Inhalt und Richtigkeit verantwortlich – genau wie bei einem selbst geschriebenen Text.",
+      "tip": "KI-Antworten können plausibel klingen und trotzdem falsch sein – Fakten gegenprüfen."
+    },
+    {
+      "icon": "🎣",
+      "title": "Phishing-Mails erkennen",
+      "text": "Phishing-Mails sollen Sie dazu bringen, auf einen Link zu klicken, einen Anhang zu öffnen oder Zugangsdaten einzugeben. Sie wirken oft täuschend echt, nutzen bekannte Logos und erzeugen Druck: „Ihr Postfach wird heute gesperrt!“\n\nTypische Warnsignale sind künstlicher Zeitdruck, ungewöhnliche Absenderadressen, unpersönliche Anrede, Rechtschreibfehler, unerwartete Anhänge und Links, deren Ziel nicht zum angeblichen Absender passt.",
+      "example": "Eine Mail „von der IT“ fordert Sie auf, Ihr Passwort über einen Link zu „verifizieren“. Fahren Sie mit der Maus über den Link, steht dort nicht die Adresse Ihrer Behörde, sondern etwas wie „login-verwaltung-sicher.xyz“.",
+      "question": "Welches Merkmal ist ein typisches Warnsignal für Phishing?",
+      "options": [
+        "Die Mail kommt von einer bekannten Adresse und enthält erwartete Inhalte",
+        "Eine Einladung erscheint in Ihrem dienstlichen Kalender",
+        "Starker Zeitdruck: „Ihr Konto wird in 24 Stunden gesperrt!“"
+      ],
+      "correct": 2,
+      "explanation": "Künstlicher Zeitdruck ist ein klassischer Trick: Wer in Eile ist, prüft weniger genau. Im Zweifel: nicht klicken, sondern die IT über einen bekannten Weg (Telefonnummer aus dem Intranet) fragen.",
+      "tip": "Mit der Maus über einen Link fahren – NICHT klicken – und die tatsächliche Zieladresse unten im Fenster prüfen. Verdächtige Mails an die IT melden."
+    },
+    {
+      "icon": "🔑",
+      "title": "Sichere Passwörter",
+      "text": "Ein gutes Passwort ist vor allem eines: lang. Eine Passphrase aus mehreren zufälligen Wörtern ist deutlich schwerer zu knacken als ein kurzes, kompliziertes Passwort – und leichter zu merken.\n\nGenauso wichtig: Für jeden Dienst ein eigenes Passwort. Wird ein Dienst gehackt, probieren Angreifer die erbeuteten Zugangsdaten automatisch bei vielen anderen Diensten aus („Credential Stuffing“).",
+      "example": "Ein Mitarbeiter verwendet dasselbe Passwort für mehrere Online-Dienste. Einer davon wird gehackt. Angreifer nutzen die gestohlenen Zugangsdaten und melden sich damit erfolgreich bei weiteren Diensten an.",
+      "question": "Warum sollte man für jeden Online-Dienst ein eigenes Passwort verwenden?",
+      "options": [
+        "Damit man sich die Passwörter leichter merken kann.",
+        "Damit Angreifer mit einem gestohlenen Passwort nicht auf weitere Konten zugreifen können.",
+        "Damit Passwörter nicht regelmäßig geändert werden müssen."
+      ],
+      "correct": 1,
+      "explanation": "Angreifer probieren erbeutete Zugangsdaten automatisch bei vielen anderen Diensten aus („Credential Stuffing“). Mit einem eigenen Passwort je Dienst bleibt der Schaden auf das eine gehackte Konto begrenzt.",
+      "tip": "Nutzen Sie einen Passwort-Manager – im Dienst nur den freigegebenen. Passwörter nie weitergeben, auch nicht „an die IT“ am Telefon."
+    },
+    {
+      "icon": "📲",
+      "title": "Zwei-Faktor-Authentifizierung",
+      "text": "Bei der Zwei-Faktor-Authentifizierung (2FA) brauchen Sie zum Anmelden zwei verschiedene Dinge: etwas, das Sie wissen (Passwort), und etwas, das Sie besitzen (z. B. Smartphone-App, Sicherheitsschlüssel) oder etwas, das Sie sind (Fingerabdruck).\n\nSelbst wenn Ihr Passwort gestohlen wird, kommt ein Angreifer ohne den zweiten Faktor nicht weiter. Achtung: Angreifer versuchen deshalb, Ihnen den Bestätigungscode am Telefon oder per Mail zu entlocken.",
+      "example": "Sie bekommen eine Push-Nachricht „Anmeldung bestätigen?“, obwohl Sie sich gerade gar nicht anmelden. Das bedeutet: Jemand kennt vermutlich Ihr Passwort! Ablehnen, Passwort ändern, IT informieren.",
+      "question": "Was sollten Sie tun, wenn Sie eine 2FA-Anfrage erhalten, die Sie nicht ausgelöst haben?",
+      "options": [
+        "Bestätigen, damit die Nachricht verschwindet",
+        "Ablehnen, Passwort ändern und die IT informieren",
+        "Ignorieren – das ist sicher nur ein Fehler"
+      ],
+      "correct": 1,
+      "explanation": "Eine unerwartete Anfrage ist ein Alarmzeichen: Ihr Passwort ist vermutlich bekannt. Durch das Ablehnen hält der zweite Faktor den Angreifer auf – nun schnell das Passwort ändern.",
+      "tip": "Aktiviere die Zwei-Faktor-Authentifizierung konsequent überall dort, wo sie angeboten wird – beruflich und privat."
+    },
+    {
+      "icon": "🎭",
+      "title": "Social Engineering",
+      "text": "Beim Social Engineering wird nicht die Technik, sondern der Mensch angegriffen. Täter nutzen Hilfsbereitschaft, Respekt vor Autorität, Neugier oder Angst aus – am Telefon, per Mail, in sozialen Netzwerken oder sogar persönlich am Empfang.\n\nOft sammeln Angreifer vorab Informationen aus Organigrammen, Websites oder Profilen, um glaubwürdig zu wirken.",
+      "example": "Eine freundliche Person bittet dich, ihr kurz die Tür nach Dienstschluss zu öffnen – „der Chef wartet schon“.",
+      "question": "Was ist die beste Reaktion auf eine ungewöhnliche Bitte, die Druck oder Autorität ausnutzt?",
+      "options": [
+        "Sofort helfen, um niemanden zu verärgern",
+        "Die Bitte ignorieren und niemandem davon erzählen",
+        "Über einen bekannten, unabhängigen Weg nachfragen und prüfen"
+      ],
+      "correct": 2,
+      "explanation": "Rückfragen über einen unabhängigen Kanal (bekannte Telefonnummer, persönlich) entlarven fast jeden Social-Engineering-Versuch. Gute Kolleginnen und Kollegen nehmen Ihnen eine Prüfung nie übel.",
+      "tip": "Bleiben Sie höflich, aber aufmerksam: Sprechen Sie unbekannte Personen in nicht öffentlichen Diensträumen oder außerhalb der Dienstzeiten an. Fragen Sie nach dem Grund ihrer Anwesenheit und informieren Sie im Zweifelsfall die zuständige Stelle."
+    },
+    {
+      "icon": "🎅",
+      "title": "Nikolaus-Special: USB-Sticks und gefährliche Geschenke",
+      "text": "Ein gefundener USB-Stick, ein Werbegeschenk mit Ladekabel oder ein „kostenloser“ Speicherstick auf einer Messe: Solche Geschenke können Schadsoftware enthalten. Manche Geräte sehen aus wie USB-Sticks, geben sich dem Computer aber als Tastatur aus und tippen in Sekunden Befehle ein.\n\nAngreifer legen präparierte Sticks gezielt auf Parkplätzen oder in Fluren ab – in der Hoffnung, dass Neugier siegt.",
+      "example": "Auf dem Parkplatz liegt ein USB-Stick mit der Aufschrift „Gehälter 2026 – vertraulich“. Genau diese Neugier ist der Köder.",
+      "question": "Sie finden auf dem Parkplatz einen USB-Stick. Was tun Sie?",
+      "options": [
+        "Nicht einstecken, sondern bei der IT abgeben",
+        "Am Dienst-PC einstecken, um den Besitzer zu finden",
+        "Am privaten Laptop einstecken – da ist es ja egal"
+      ],
+      "correct": 0,
+      "explanation": "Unbekannte Datenträger gehören niemals in einen Computer – weder dienstlich noch privat. Die IT kann sie gefahrlos prüfen oder vernichten.",
+      "tip": "Auch beim Laden gilt: Öffentliche USB-Ladestationen und geschenkte Kabel meiden – besser das eigene Netzteil an der Steckdose nutzen."
+    },
+    {
+      "icon": "🔒",
+      "title": "Ransomware",
+      "text": "Ransomware ist Erpressungssoftware: Sie verschlüsselt Daten und verlangt Lösegeld für die Entschlüsselung. Häufig stehlen Täter die Daten zusätzlich und drohen mit Veröffentlichung.\n\nDer Einstieg erfolgt oft über Phishing-Mails, unsichere Fernzugänge oder fehlende Sicherheitsupdates. Für Behörden kann ein Angriff bedeuten, dass Bürgerdienste tage- oder wochenlang ausfallen.",
+      "example": "Plötzlich lassen sich Dateien auf dem Netzlaufwerk nicht mehr öffnen, ihre Endungen sind seltsam verändert und auf dem Desktop liegt eine Textdatei mit Zahlungsanweisungen.",
+      "question": "Was ist der wichtigste erste Schritt, wenn Sie einen Ransomware-Befall vermuten?",
+      "options": [
+        "Das Lösegeld schnell bezahlen, um Schaden zu vermeiden",
+        "Netzwerkverbindungen/WLAN trennen und sofort die IT informieren",
+        "Den Rechner neu starten und weiterarbeiten"
+      ],
+      "correct": 1,
+      "explanation": "Verbindung trennen (LAN-Kabel ziehen, WLAN aus) begrenzt die Ausbreitung. Dann sofort die IT bzw. den Notfallkontakt informieren. Den Rechner nicht einfach ausschalten oder neu starten, wenn die IT nichts anderes sagt – Spuren könnten wichtig sein.",
+      "tip": "Hinterlegen Sie die Notfallnummern bzw. das Merkblatt zur Meldung von Sicherheitsvorfällen ausgedruckt an Ihrem Arbeitsplatz. Im Ernstfall müssen diese Informationen auch ohne Zugriff auf den PC verfügbar sein."
+    },
+    {
+      "icon": "✉️",
+      "title": "E-Mail-Sicherheit",
+      "text": "E-Mail ist das wichtigste Einfallstor für Angriffe. Absendernamen lassen sich leicht fälschen; angezeigt wird oft nur „Max Mustermann“, während die tatsächliche Adresse ganz anders lautet.\n\nBesonders gefährlich sind Archive (Zip-Dateien) mit Passwort. Der Virenscanner kann nicht hineinsehen!",
+      "example": "Eine Antwort auf eine echte, ältere Mail-Unterhaltung enthält plötzlich ein ZIP-Archiv mit dem Hinweis „Passwort: 2026“. Die Unterhaltung wurde zuvor bei einem Partner erbeutet.",
+      "question": "Ein Office-Dokument aus einer Mail fordert Sie auf, „Inhalte zu aktivieren“ bzw. Makros zuzulassen. Was tun Sie?",
+      "options": [
+        "Makros aktivieren, sonst sieht man ja nichts",
+        "Das Dokument an alle Kollegen weiterleiten, damit sie es prüfen",
+        "Nicht aktivieren und die Mail der IT melden"
+      ],
+      "correct": 2,
+      "explanation": "Die Aufforderung, Makros zu aktivieren, ist ein klassisches Zeichen für Schadsoftware. Echte Dokumente brauchen das so gut wie nie.",
+      "tip": "Lassen Sie sich im Mailprogramm immer die vollständige Absenderadresse anzeigen – nicht nur den Namen."
+    },
+    {
+      "icon": "🔳",
+      "title": "QR-Code-Betrug („Quishing“)",
+      "text": "QR-Codes sind praktisch – und bei Betrügern beliebt. Man sieht nicht, wohin sie führen. Gefälschte Codes werden über echte geklebt, etwa an Parkautomaten oder Ladesäulen, oder in Phishing-Mails verschickt, weil Mailfilter Bilder schlechter prüfen können als Links.\n\nDas Ziel: Zugangsdaten oder Zahlungsdaten abgreifen.",
+      "example": "Am Parkautomaten klebt ein Aufkleber „Jetzt bequem per App zahlen“ mit QR-Code. Er führt auf eine gefälschte Bezahlseite, die Ihre Kreditkartendaten sammelt.",
+      "question": "Woran erkennen Sie am besten, ob ein QR-Code sicher ist?",
+      "options": [
+        "An der Farbe und Größe des QR-Codes",
+        "An der angezeigten Zieladresse vor dem Öffnen – und ob der Code überklebt wirkt",
+        "QR-Codes sind grundsätzlich sicher"
+      ],
+      "correct": 1,
+      "explanation": "Die meisten Kamera-Apps zeigen die Zieladresse vor dem Öffnen an. Passt sie nicht zum Anbieter oder wirkt der Code aufgeklebt, lieber die offizielle App oder Website direkt aufrufen.",
+      "tip": "Auf QR-Codes in E-Mails, die zu einer Anmeldung auffordern, gar nicht erst reagieren – das ist fast immer Phishing."
+    },
+    {
+      "icon": "🤖",
+      "title": "Künstliche Intelligenz und Deepfakes",
+      "text": "Mit KI lassen sich täuschend echte Texte, Stimmen und Videos erzeugen. Betrüger nutzen das, um Vorgesetzte am Telefon zu imitieren, gefälschte Videokonferenzen zu inszenieren oder perfekt formulierte Phishing-Mails ohne Rechtschreibfehler zu schreiben.\n\nAuch beim eigenen KI-Einsatz gilt: Keine personenbezogenen oder vertraulichen Daten in öffentliche, nicht freigegebene KI-Tools eingeben.",
+      "example": "Die „Amtsleitung“ ruft an – die Stimme klingt echt – und bittet Sie, dringend eine Zahlung freizugeben oder vertrauliche Unterlagen zu schicken. Die Nummer ist unterdrückt.",
+      "question": "Wie schützen Sie sich am besten vor einem Deepfake-Anruf Ihrer „Vorgesetzten“?",
+      "options": [
+        "Über eine bekannte Nummer zurückrufen oder persönlich nachfragen",
+        "Genau auf die Stimme achten – Deepfakes hört man immer",
+        "Sofort handeln, Vorgesetzte haben Vorrang"
+      ],
+      "correct": 0,
+      "explanation": "Gute Deepfakes sind kaum zu erkennen. Ein Rückruf über einen bekannten Weg oder ein vereinbartes Vier-Augen-Prinzip schützt zuverlässig.",
+      "tip": "Ungewöhnliche Bitten mit Zeitdruck und Geheimhaltung („Sagen Sie niemandem etwas“) sind immer ein Alarmzeichen – egal wie echt die Stimme klingt."
+    },
+    {
+      "icon": "☁️",
+      "title": "Cloud-Speicher – praktisch, aber nicht ohne Risiko",
+      "text": "Cloud-Dienste wie Google Drive, Dropbox oder OneDrive ermöglichen es, Dateien online zu speichern und unkompliziert mit anderen zu teilen.\n\nDoch nicht jeder Cloud-Speicher ist für den dienstlichen Einsatz geeignet. Durch falsch gesetzte Freigaben können Unbefugte auf vertrauliche Dokumente zugreifen.\n\nEin weiteres Risiko ist Schadsoftware: Beim Austausch von Dateien über externe Cloud-Speicher können wichtige Sicherheitsmaßnahmen wie die Virenprüfung am E-Mail-Gateway umgangen werden. Dadurch kann Schadsoftware leichter in das Behördennetz gelangen.",
+      "example": "Ein Mitarbeiter erhält einen Link zu einer Datei in einem Cloud-Speicher. Er lädt die vermeintliche Rechnung herunter und öffnet sie. Tatsächlich enthält die Datei Schadsoftware, die nicht durch den Virenscanner am E-Mail-Gateway geprüft wurde.",
+      "question": "Warum können externe Cloud-Speicher ein Sicherheitsrisiko darstellen?",
+      "options": [
+        "Weil Cloud-Speicher grundsätzlich keine Dateien verschlüsseln",
+        "Weil beim Dateiaustausch wichtige Sicherheitskontrollen umgangen werden können",
+        "Weil Dateien in Cloud-Speichern automatisch öffentlich zugänglich sind"
+      ],
+      "correct": 1,
+      "explanation": "Dateien, die per Cloud-Link statt als E-Mail-Anhang kommen, laufen nicht durch die Virenprüfung am E-Mail-Gateway. Zudem können falsch gesetzte Freigaben vertrauliche Dokumente für Unbefugte öffnen.",
+      "tip": "Nutzen Sie für dienstliche Dateien ausschließlich freigegebene Cloud-Dienste. Öffnen Sie keine unerwarteten Cloud-Links und laden Sie keine unbekannten Dateien herunter. Auch Dateien aus Cloud-Speichern können Schadsoftware enthalten."
+    },
+    {
+      "icon": "📶",
+      "title": "Öffentliches WLAN",
+      "text": "Kostenlose WLANs in Cafés, Hotels oder Bahnhöfen sind bequem, aber nicht immer vertrauenswürdig. Angreifer können gefälschte Hotspots mit echt klingenden Namen aufbauen („Hotel_Gast_Free“) und Datenverkehr mitlesen oder umleiten.\n\nHTTPS schützt die Inhalte zwar, trotzdem sind offene Netze ein Risiko – vor allem für dienstliche Geräte.",
+      "example": "Im Hotel gibt es zwei Netze: „Hotel-Gaeste“ und „Hotel-Gaeste-5G-FREE“. Das zweite hat ein Angreifer im Nachbarzimmer aufgebaut.",
+      "question": "Wie arbeiten Sie unterwegs mit dem Dienstgerät am sichersten?",
+      "options": [
+        "Mit jedem offenen WLAN, Hauptsache schnell",
+        "Über das dienstliche VPN bzw. den mobilen Hotspot des Diensthandys",
+        "Im offenen WLAN, aber nur nachts"
+      ],
+      "correct": 1,
+      "explanation": "Das dienstliche VPN verschlüsselt den gesamten Verkehr bis ins Netz Ihrer Institution. Ein eigener mobiler Hotspot ist eine gute Alternative zu fremden WLANs.",
+      "tip": "Prüfen Sie genau, bevor Sie sich mit einem unbekannten WLAN verbinden."
+    },
+    {
+      "icon": "🔄",
+      "title": "Sicherheitsupdates",
+      "text": "Updates schließen Sicherheitslücken, die oft schon aktiv ausgenutzt werden. Zwischen Veröffentlichung eines Updates und den ersten Angriffen vergehen manchmal nur Stunden, denn Angreifer analysieren die Updates und suchen nach ungepatchten Systemen.\n\nIm Dienst kümmert sich die IT zentral um Updates – Ihre Aufgabe ist, Neustarts nicht ewig hinauszuzögern.",
+      "example": "Der Dienst-PC meldet seit zwei Wochen „Neustart erforderlich, um Updates abzuschließen“ – und wird jeden Abend nur in den Ruhezustand versetzt.",
+      "question": "Was ist der beste Umgang mit Update-Hinweisen?",
+      "options": [
+        "Zeitnah neu starten bzw. Updates installieren lassen",
+        "Updates abschalten, sie stören nur",
+        "Erst updaten, wenn etwas kaputt ist"
+      ],
+      "correct": 0,
+      "explanation": "Viele Angriffe nutzen längst bekannte Lücken, für die es bereits Updates gibt. Wer zeitnah aktualisiert, schließt die Tür, bevor jemand durchgeht.",
+      "tip": "Auch privat: automatische Updates für Smartphone, Router, Browser und Apps aktivieren. Geräte ohne Updates (veraltete Router!) ersetzen."
+    },
+    {
+      "icon": "📱",
+      "title": "Smartphone-Sicherheit",
+      "text": "Smartphones enthalten heute oft mehr sensible Daten als der PC: Mails, Fotos, Chats, Zugangscodes. Eine sichere Bildschirmsperre, aktuelle Updates und Apps nur aus offiziellen Stores sind die Basis.\n\nAchten Sie auf App-Berechtigungen: Braucht eine Taschenlampen-App wirklich Zugriff auf Kontakte und Standort?",
+      "example": "Per SMS kommt der Hinweis „Ihr Paket wartet – installieren Sie unsere Tracking-App“ mit einem Download-Link außerhalb des App-Stores.",
+      "question": "Was ist ein Warnsignal bei einer neuen App?",
+      "options": [
+        "Die App stammt aus dem offiziellen App-Store",
+        "Die App hat viele echte Bewertungen",
+        "Die App verlangt Berechtigungen, die für ihre Funktion nicht nötig sind"
+      ],
+      "correct": 2,
+      "explanation": "Übertriebene Berechtigungen deuten auf Datensammelei oder Schadsoftware hin. Apps nur aus offiziellen Stores installieren und Berechtigungen regelmäßig prüfen.",
+      "tip": "Melde den Verlust eines Diensthandys sofort der IT!"
+    },
+    {
+      "icon": "🔐",
+      "title": "Verschlüsselung und HTTPS",
+      "text": "HTTPS verschlüsselt die Verbindung zwischen Ihrem Browser und einer Website. So kann niemand unterwegs mitlesen oder Inhalte verändern. Erkennbar ist das an „https://“ in der Adresszeile.\n\nAber Achtung: HTTPS sagt nur, dass die Verbindung verschlüsselt ist – nicht, dass die Website vertrauenswürdig ist. Auch Betrüger nutzen HTTPS.",
+      "example": "Die Seite „https://sparkasse-sicherheitspruefung.info“ hat ein Schloss-Symbol – ist aber trotzdem eine Phishing-Seite.",
+      "question": "Was garantiert das Schloss-Symbol bzw. „https://“ im Browser?",
+      "options": [
+        "Dass die Website seriös und geprüft ist",
+        "Dass die Verbindung zur angezeigten Adresse verschlüsselt ist",
+        "Dass die Website frei von Viren ist"
+      ],
+      "correct": 1,
+      "explanation": "HTTPS schützt den Transportweg – ob der Betreiber vertrauenswürdig ist, müssen Sie anhand der Adresse selbst prüfen.",
+      "tip": "Sensible Seiten (Bank, Behördenportale) über ein Lesezeichen oder durch Eintippen der bekannten Adresse aufrufen – nicht über Links in Mails."
+    },
+    {
+      "icon": "🕸️",
+      "title": "Gefälschte Webseiten",
+      "text": "Gefälschte Webseiten imitieren Banken, Online-Shops oder Behördenportale bis ins Detail. Oft unterscheidet sich nur die Adresse minimal: ein vertauschter Buchstabe, eine andere Endung oder ein zusätzlicher Bindestrich.\n\nFake-Shops locken mit extrem günstigen Preisen und verlangen Vorkasse.",
+      "example": "„arnazon.de“ statt „amazon.de“ – das „rn“ sieht auf den ersten Blick aus wie ein „m“.",
+      "question": "Woran erkennen Sie eine gefälschte Webseite am zuverlässigsten?",
+      "options": [
+        "An der genauen Domain in der Adresszeile",
+        "Am professionellen Design",
+        "Am Vorhandensein eines Impressums"
+      ],
+      "correct": 0,
+      "explanation": "Design und Impressum lassen sich leicht kopieren. Entscheidend ist die Domain direkt vor der Endung (.de, .com …) – sie muss exakt stimmen.",
+      "tip": "Bei unbekannten Shops: den „Fakeshop-Finder“ der Verbraucherzentrale nutzen und nie per Vorkasse an Unbekannte zahlen."
+    },
+    {
+      "icon": "🏠",
+      "title": "Homeoffice-Sicherheit",
+      "text": "Im Homeoffice gelten dieselben Sicherheitsregeln wie im Büro – nur ohne Pforte und Kollegen, die auf Ungewöhnliches achten. Bildschirm sperren, vertrauliche Gespräche nicht neben smarten Lautsprechern führen und Unterlagen sicher aufbewahren.\n\nDienstliche Geräte sind für dienstliche Zwecke da – nicht für die Hausaufgaben der Kinder oder private Downloads.",
+      "example": "Während einer Videokonferenz mit personenbezogenen Daten sitzt der Besuch auf dem Sofa im selben Raum, der Bildschirm ist gut sichtbar.",
+      "question": "Was gehört zu sicherem Arbeiten im Homeoffice?",
+      "options": [
+        "Das Dienstgerät auch der Familie zur Verfügung stellen",
+        "Bildschirm sperren und vertrauliche Inhalte vor fremden Blicken schützen",
+        "Ausdrucke einfach ins Altpapier werfen"
+      ],
+      "correct": 1,
+      "explanation": "Dienstgeräte bleiben dienstlich, der Bildschirm wird beim Verlassen gesperrt und vertrauliche Ausdrucke werden datenschutzgerecht vernichtet bzw. ins Büro zurückgebracht.",
+      "tip": "Sichern Sie Ihr Heim-WLAN mit WPA2/WPA3 und einem starken Passwort und ändern Sie das Standardpasswort Ihres Routers."
+    },
+    {
+      "icon": "🪪",
+      "title": "Identitätsdiebstahl",
+      "text": "Beim Identitätsdiebstahl nutzen Kriminelle persönliche Daten, um in fremdem Namen Verträge abzuschließen, Waren zu bestellen oder Konten zu eröffnen. Grundlage sind oft Datenlecks, Phishing oder zu freizügig geteilte Informationen in sozialen Netzwerken.\n\nAusweiskopien sind besonders wertvoll für Betrüger.",
+      "example": "Für eine angebliche „Wohnungsbesichtigung“ sollen Sie vorab eine Kopie Ihres Personalausweises schicken – der Vermieter ist nie erreichbar.",
+      "question": "Was hilft am besten gegen Identitätsdiebstahl?",
+      "options": [
+        "Ausweiskopien großzügig verschicken, wenn danach gefragt wird",
+        "Sparsam mit persönlichen Daten umgehen und Ausweiskopien schwärzen bzw. kennzeichnen",
+        "Überall dasselbe Passwort verwenden, damit man es sich merkt"
+      ],
+      "correct": 1,
+      "explanation": "Je weniger Daten im Umlauf sind, desto schwerer der Missbrauch. Ausweiskopien nur wenn nötig, nicht benötigte Daten schwärzen und mit Zweck und Datum kennzeichnen („Kopie für … am …“).",
+      "tip": "Prüfen Sie z. B. beim HPI-Identity-Leak-Checker, ob Ihre E-Mail-Adresse in bekannten Datenlecks auftaucht."
+    },
+    {
+      "icon": "💾",
+      "title": "Backups",
+      "text": "Ein Backup ist deine Versicherung gegen Datenverlust durch Defekte, Diebstahl oder Ransomware. Besonders wichtig ist eine Offline-Kopie, die nicht dauerhaft mit den Geräten verbunden ist und idealerweise außer Haus aufbewahrt wird.\n\nKein Backup? Kein Mitleid!",
+      "example": "Die einzige Sicherung der Familienfotos liegt auf einer externen Festplatte, die dauerhaft am PC angeschlossen ist. Ein Ransomware-Angriff verschlüsselt sowohl die Fotos als auch die Sicherung.",
+      "question": "Warum sollte eine Datensicherung möglichst offline aufbewahrt werden?",
+      "options": [
+        "Weil dadurch die Datensicherung schneller wird",
+        "Weil Schadsoftware eine nicht angeschlossene Sicherung nicht direkt verschlüsseln kann",
+        "Weil Offline-Backups keinen Speicherplatz benötigen"
+      ],
+      "correct": 1,
+      "explanation": "Ransomware verschlüsselt alles, was sie über den PC oder das Netzwerk erreichen kann – auch dauerhaft angeschlossene Sicherungen. Eine getrennt aufbewahrte Kopie bleibt dagegen unberührt.",
+      "tip": "Speichere dienstliche Dateien auf den vorgesehenen Netzlaufwerken oder in der E-Akte. Dateien, die ausschließlich lokal auf dem PC liegen, werden möglicherweise nicht gesichert und können bei einem Defekt unwiederbringlich verloren gehen."
+    },
+    {
+      "icon": "🏛️",
+      "title": "Cyberangriffe auf Behörden",
+      "text": "Auch Kommunen und Landratsämter werden immer wieder Ziel von Cyberangriffen. Die Folgen reichen von tagelangen Ausfällen bei Zulassungsstelle und Bürgerbüro bis zur Veröffentlichung sensibler Daten. In Deutschland wurde 2021 nach einem Angriff auf einen Landkreis sogar erstmals der Katastrophenfall wegen eines Cyberangriffs ausgerufen.\n\nAngreifer setzen auf die schwächste Stelle – oft ist das ein einzelner Klick.",
+      "example": "Nach einem Angriff können Bürgerinnen und Bürger wochenlang keine Fahrzeuge zulassen, Sozialleistungen verzögern sich, und Mitarbeitende arbeiten wieder mit Papier und Stift.",
+      "question": "Warum sind gerade Behörden ein attraktives Ziel?",
+      "options": [
+        "Weil Behörden keine IT haben",
+        "Weil dort keine wichtigen Daten liegen",
+        "Weil sie viele sensible Daten verwalten und Ausfälle großen Druck erzeugen"
+      ],
+      "correct": 2,
+      "explanation": "Behörden verwalten viele sensible Daten und erbringen unverzichtbare Leistungen. Genau dieser Druck macht sie für Erpresser interessant – und jede und jeden Einzelnen zu einem wichtigen Teil der Abwehr.",
+      "tip": "Lieber einmal zu viel melden: Ein frühzeitig gemeldeter Verdacht kann einen ganzen Angriff stoppen."
+    },
+    {
+      "icon": "🥋",
+      "title": "Digitale Selbstverteidigung",
+      "text": "Digitale Selbstverteidigung bedeutet: bewusst entscheiden, welche Daten Sie preisgeben, und Ihre Konten gut schützen. Dazu gehören sparsame Profile in sozialen Netzwerken, sichere Privatsphäre-Einstellungen, starke Passwörter mit 2FA und ein gesundes Misstrauen gegenüber zu guten Angeboten.\n\nDie gute Nachricht: Schon wenige Gewohnheiten machen Sie zu einem deutlich schwereren Ziel.",
+      "example": "Im Social-Media-Profil stehen Geburtsdatum, Name des Haustiers, Arbeitgeber und Urlaubszeitraum – ideale Zutaten für Passwort-Rateversuche, Social Engineering und Einbrecher.",
+      "question": "Welche Gewohnheit stärkt Ihre digitale Selbstverteidigung am meisten?",
+      "options": [
+        "Möglichst viele persönliche Details öffentlich teilen",
+        "Konten mit 2FA schützen und Privatsphäre-Einstellungen regelmäßig prüfen",
+        "Jede App-Anfrage sofort erlauben"
+      ],
+      "correct": 1,
+      "explanation": "2FA und sparsame Privatsphäre-Einstellungen nehmen Angreifern die wichtigsten Werkzeuge: gestohlene Passwörter und frei verfügbare persönliche Informationen.",
+      "tip": "Nehmen Sie sich diese Woche 15 Minuten Zeit für einen „Privatsphäre-Check“ Ihrer wichtigsten Konten."
+    },
+    {
+      "icon": "☎️",
+      "title": "Betrügerische Telefonanrufe",
+      "text": "Telefonbetrug („Vishing“) funktioniert erschreckend gut: Angebliche Microsoft-Mitarbeitende, falsche Polizisten oder „die Bank“ rufen an. Die angezeigte Nummer lässt sich fälschen („Call-ID-Spoofing“) – selbst die 110 kann im Display erscheinen.\n\nZiel ist meist, Sie zur Installation einer Fernwartungssoftware, zur Herausgabe von Codes oder zu Überweisungen zu bewegen.",
+      "example": "Der „IT-Support“ ruft an: „Wir sehen einen Virus auf Ihrem PC. Bitte installieren Sie kurz dieses Fernwartungsprogramm, dann beheben wir das.“",
+      "question": "Ein Anrufer gibt sich als IT-Support aus und möchte per Fernwartung auf Ihren PC. Was tun Sie?",
+      "options": [
+        "Auflegen und die IT über die bekannte interne Nummer kontaktieren",
+        "Den Zugriff erlauben, die IT wird es schon wissen",
+        "Dem Anrufer Ihr Passwort nennen, damit es schneller geht"
+      ],
+      "correct": 0,
+      "explanation": "Seriöse Stellen fordern nie unaufgefordert Fernzugriff, Passwörter oder Codes am Telefon. Auflegen ist nicht unhöflich, sondern richtig – und anschließend selbst über eine bekannte Nummer zurückrufen.",
+      "tip": "Die Polizei ruft niemals unter 110 an. Bei Verdacht: auflegen und selbst die bekannte Nummer wählen."
+    },
+    {
+      "icon": "🚨",
+      "title": "Verhalten bei Sicherheitsvorfällen",
+      "text": "Fehler passieren – entscheidend ist, schnell zu reagieren. Wer auf einen Phishing-Link geklickt oder Zugangsdaten eingegeben hat, sollte das sofort melden. Jede Minute zählt, damit die IT Passwörter sperren und Schaden begrenzen kann.\n\nEine gute Sicherheitskultur bestraft keine Meldungen, sondern ist dankbar dafür.",
+      "example": "Sie merken nach dem Klick, dass die Anmeldeseite seltsam aussah und Sie Ihr Passwort dort eingegeben haben.",
+      "question": "Sie haben versehentlich Ihre Zugangsdaten auf einer Phishing-Seite eingegeben. Was ist richtig?",
+      "options": [
+        "Nichts sagen – es ist ja vermutlich nichts passiert",
+        "Erst einmal abwarten, ob etwas Ungewöhnliches passiert",
+        "Sofort die IT informieren und das Passwort ändern (lassen)"
+      ],
+      "correct": 2,
+      "explanation": "Schnelles Melden ist der wichtigste Beitrag zur Schadensbegrenzung. Die IT kann Zugänge sperren, Spuren sichern und andere warnen. Niemand muss sich dafür schämen.",
+      "tip": "Merke Dir den Dreiklang: Ruhe bewahren – Verbindung trennen, wenn Schadsoftware vermutet wird – sofort melden (Merkblatt zur Meldung von Sicherheitsvorfällen)."
+    },
+    {
+      "icon": "⭐",
+      "title": "Cybersecurity-Weihnachtsfinale",
+      "text": "Geschafft! Sie haben sich durch Phishing, Passwörter, Ransomware, Deepfakes und vieles mehr gearbeitet. Die wichtigste Erkenntnis: Cybersicherheit ist kein reines IT-Thema. Sie entsteht durch viele kleine, richtige Entscheidungen von Menschen – jeden Tag.\n\nAufmerksam sein, im Zweifel nachfragen, Vorfälle schnell melden: Damit sind Sie die stärkste Firewall Ihrer Institution.",
+      "example": "Ein einziger aufmerksamer Mitarbeiter, der eine verdächtige Mail meldet, kann einen Angriff auf die gesamte Behörde verhindern.",
+      "question": "Wer ist die wichtigste Verteidigungslinie gegen Cyberangriffe?",
+      "options": [
+        "Nur die IT-Abteilung",
+        "Wir alle gemeinsam – mit aufmerksamem Verhalten",
+        "Allein der Virenscanner"
+      ],
+      "correct": 1,
+      "explanation": "Technik ist wichtig, aber Angreifer zielen auf Menschen. Wenn alle mitdenken und melden, wird die ganze Institution sicherer. Frohe Weihnachten! 🎄",
+      "tip": "Teilen Sie Ihr Wissen: Erzählen Sie Familie und Freunden von einem Tipp aus diesem Kalender – so wird Weihnachten für alle ein Stück sicherer."
+    }
+  ]
+}

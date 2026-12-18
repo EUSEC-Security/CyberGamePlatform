@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "code": "en",
+    "name": "English",
+    "locale": "en-GB",
+    "datetime_format": "d/m/Y, H:i:s",
+    "_info": "Default and fallback language. Placeholders in {curly braces} must be kept. Option order in 'items' must match the 'correct' index of THIS file."
+  },
+  "ui": {
+    "default_title": "CyberAdvent – Crack the code, not your security!",
+    "default_subtitle": "{count} doors. {count} cyber missions. A little safer every day.",
+    "nav_calendar": "Calendar",
+    "nav_info": "How it works & terms",
+    "lang_label": "Language",
+    "winners_title": "Selected tickets",
+    "winners_intro": "The following ticket numbers have been selected:",
+    "winners_contact": "If your ticket number is listed, please contact {contact} to verify your ticket and, if applicable, arrange collection of your prize. Please have your ticket number, draw time and check digit ready.",
+    "winners_deadline": "Please get in touch by {deadline}.",
+    "winners_collected": "collected",
+    "back_to_calendar": "Back to the calendar",
+    "winners_teaser": "{n} tickets have been selected so far.",
+    "winners_teaser_sub": "Is yours among them? See the list of selected tickets.",
+    "info_teaser_sub": "How it works, FAQ, privacy and all rules at a glance.",
+    "winners_none": "No tickets have been selected yet.",
+    "winners_none_sub": "Check back later – selected ticket numbers will appear here.",
+    "today_all": "Preview: all {count} items are unlocked for testing.",
+    "today_before": "The calendar starts on {date}. Until then, all items stay closed.",
+    "today_after": "The calendar has ended. You can still open all items to read them.",
+    "today_running": "Today’s item: number {n} is waiting for you!",
+    "today_open_all": "All items can be played until {date}.",
+    "locked_toast": "Patience! Number {n} opens on {date}.",
+    "locked_soon": "Just a little longer!",
+    "door_label": "Item {n} – {state}",
+    "door_locked": "locked",
+    "door_today": "available today",
+    "door_drawn": "ticket already drawn on this device",
+    "door_past": "past, open to read",
+    "ribbon_today": "Today",
+    "ribbon_drawn": "Ticket",
+    "item": "Mission {n}",
+    "example_title": "Real-world example",
+    "quiz_title": "Mini quiz",
+    "poll_title": "Quick question",
+    "tip_title": "Security tip",
+    "close": "Close",
+    "correct": "Correct!",
+    "wrong": "Not quite. Read the text and the example again – you can try again right away!",
+    "past_note": "This mission is over – the solution is shown for reference. Tickets are only drawn on the day itself.",
+    "already_drawn": "A ticket has already been drawn for today on this device. One ticket per person and day is permitted.",
+    "already_drawn_max": "{n} tickets have already been drawn on this device today – no more are possible per device and day. One ticket per person and day counts.",
+    "consent": "By drawing a ticket you confirm that you belong to the eligible organisation and accept the terms and conditions (version {v}).",
+    "countdown_title": "Your ticket is being drawn …",
+    "draw_failed": "The draw could not be completed.",
+    "mission_done": "Mission accomplished!",
+    "los_title": "Mission accomplished! Your ticket has been drawn!",
+    "los_nr": "Ticket number",
+    "los_time": "Draw time",
+    "los_check": "Check digit",
+    "los_test": "Test ticket – not valid in the prize draw",
+    "los_warning": "Important: this ticket is shown to you only now and never again. A prize can only be claimed with the ticket number, draw time and check digit. Save the ticket as a PDF or print it now. Keep the check digit secret.",
+    "btn_pdf": "Save ticket as PDF",
+    "btn_print": "Print",
+    "btn_done": "Done – close",
+    "saved": "Saved. Keep your ticket safe – it will never be shown again.",
+    "close_confirm": "Your ticket has not been saved yet!\n\nTicket number: {nr}\nDraw time: {time}\nCheck digit: {check}\n\nAfter closing it will NEVER be shown again. Without these details a prize cannot be claimed.\n\nClose anyway?",
+    "pdf_heading": "Your ticket",
+    "pdf_item": "Item {n}: {title}",
+    "pdf_warning": "Important: this ticket is shown only once. A prize can only be claimed with the ticket number, draw time and check digit. Keep the check digit secret.",
+    "pdf_contact": "Contact: {contact}",
+    "pdf_published": "Selected ticket numbers are published on the CyberAdvent page.",
+    "pdf_created": "Created on {date} · please keep safe.",
+    "pdf_test": "TEST TICKET from preview mode – not valid",
+    "pdf_toast": "PDF created – please check your downloads.",
+    "net_error": "Connection to the server failed. Please check your internet connection.",
+    "unknown_error": "Unknown error",
+    "sound_on": "Sound on",
+    "sound_off": "Sound off",
+    "info_title": "Welcome to the CyberAdvent challenge!",
+    "info_lead": "{count} missions and plenty of knowledge about your digital security. Open your item, read the mission and solve the task.",
+    "info_lead_prize": " Every correct answer earns you a ticket for the prize draw!",
+    "info_hint": "No registration, no cookies, no name, no e-mail address.",
+    "faq_how_q": "How does it work?",
+    "faq_how_a": "Open the item of the day, read the short cyber mission and answer the question. If your answer is wrong, you can simply try again.",
+    "faq_how_prize": " If it is correct, your ticket is drawn after a {delay}-second countdown: you receive a ticket number, the draw time and a secret check digit.",
+    "faq_when_q": "When do the items open?",
+    "faq_when_daily": "From {start} to {end}, one new item opens every day – the server time ({tz}) counts. Tickets are only available on the day itself. Past items can still be opened to read.",
+    "faq_when_all": "All items can be played from {start} to {end} – the server time ({tz}) counts.",
+    "faq_once_q": "Important: your ticket is shown only once",
+    "faq_once_a": "Save your ticket immediately as a PDF or print it. It will never be shown again – not even on request. A prize can only be claimed with the ticket number, draw time and check digit.",
+    "faq_prize_q": "What can I win?",
+    "faq_result_q": "How do I find out whether my ticket was selected?",
+    "faq_result_a": "Tickets are selected by the organisation and published at the top of this page with their ticket number. If yours is listed, contact {contact} to verify your ticket and, if applicable, collect your prize.",
+    "faq_result_deadline": " Please get in touch by {deadline}.",
+    "faq_noprize_q": "Is there a prize draw?",
+    "faq_noprize_a": "No prize draw is planned this time – CyberAdvent is a learning game.",
+    "faq_who_q": "Who may take part?",
+    "faq_who_a": "Employees of {institution} may take part. Participation is voluntary – also at weekends and on private devices.",
+    "faq_who_prize": " By drawing a ticket you confirm that you belong to the eligible organisation and accept the terms and conditions.",
+    "faq_fair_q": "Which fair-play rules apply?",
+    "faq_fair_a": "Please play fair: one ticket per person and day, no automated access, no manipulation attempts, no exploitation of security vulnerabilities. Multiple tickets of the same person for the same day may be excluded. Please report vulnerabilities confidentially to the contact person.",
+    "faq_contact_q": "Who is my contact person?",
+    "faq_notes_q": "Notes from the organisation",
+    "faq_data_q": "Which data is stored?",
+    "faq_data_a": "No cookies, no tracking or analytics services, no participant ID. For each drawn ticket only the ticket number, draw time, check digit, item and terms version are stored, plus anonymous game events for statistics. Short-lived hashed counters per IP address are used to prevent abuse.",
+    "faq_data_ref": " If your browser sends it, the host name of the page you came from is also stored.",
+    "faq_data_marker": " Your browser locally remembers on which days a ticket has already been drawn on this device (no personal data, never transmitted).",
+    "faq_data_more": " The web host may keep its own access logs. Details:",
+    "privacy": "Privacy policy",
+    "imprint": "Legal notice",
+    "rules_title": "Terms and conditions (version {v})",
+    "rules_link": "Terms and conditions",
+    "footer_contact": "Contact",
+    "no_cookies": "No cookies · No tracking",
+    "logo_left": "Logo",
+    "logo_right": "Logo of {institution}",
+    "logo_footer": "Footer logo – {institution}",
+    "test_banner": "TEST MODE – preview / no valid prize tickets",
+    "test_date": "Simulated date",
+    "test_set": "Set",
+    "test_real": "Real date",
+    "test_all": "All items",
+    "test_marker": "Clear device marker",
+    "test_reset": "Delete test data",
+    "test_back": "Dashboard",
+    "test_info": "Date: {date} ({kind}) · {mode}",
+    "test_simulated": "simulated",
+    "test_realdate": "real",
+    "test_mode_all": "all items unlocked",
+    "test_mode_rules": "date rules active",
+    "test_updated": "Preview updated",
+    "test_marker_cleared": "Device marker cleared – you can draw tickets again.",
+    "test_reset_confirm": "Delete all test tickets, test winners, test events and test statistics?",
+    "test_reset_done": "Test data deleted",
+    "test_choose_date": "Please choose a date",
+    "err_locked": "Patience! This item is not open yet.",
+    "err_inactive": "This mission cannot be solved today.",
+    "err_rate": "Too many requests from this network. Please try again later or contact the organiser.",
+    "err_too_early": "The draw is still running – please wait a moment.",
+    "err_expired": "The draw has expired. Please answer the question again.",
+    "err_used": "A ticket has already been drawn for this answer.",
+    "err_ticket": "Invalid draw ticket.",
+    "err_noprize": "There is currently no prize draw.",
+    "err_error": "Invalid request."
+  },
+  "rules_template": "## CyberAdvent – Terms and conditions\n\n### 1. Eligibility\nOnly employees of {INSTITUTION} may take part.\nParticipation is voluntary and requires no registration.\n\n### 2. Period\nThe game runs from {START} to {END}.\nEach item can only be played on its own day (unless all items are open at the same time). The server time (Europe/Berlin) applies. Past items can be opened for reading; no tickets are issued for them.\n\n### 3. Weekends and private devices\nParticipation is also possible at weekends and outside working hours. The link may be sent to a private e-mail address and used on private devices.\n\n### 4. Tickets\nAnyone who answers the question of the day correctly receives a ticket with ticket number, draw time and check digit.\n**Only one ticket per person and day is permitted.** Several tickets of the same person for the same day may be excluded.\n**The ticket is shown only once.** Participants are responsible for saving it as a PDF or printing it. Lost tickets cannot be replaced.\n\n### 5. Fair play\nAll participants undertake to play fair. In particular, the following are not permitted:\n- Automated mass access\n- Deliberate manipulation attempts\n- Technical circumvention of the rules\n- Multiple tickets of the same person for the same day\n- Deliberate exploitation of security vulnerabilities\nNormal page reloads, wrong answers or technical problems are not automatically considered manipulation.\n\n### 6. Selection\nThe organisation selects tickets from all drawn tickets. The numbers of the selected tickets are published on the CyberAdvent page.\n\n### 7. Verification and collection\nHolders of selected tickets contact the named contact person. The ticket is verified only against the ticket number, draw time and check digit (e.g. as a PDF or print-out). Keep the check digit secret.\nThe organisation may verify eligibility (employment). Prizes not claimed within the published deadline may be awarded otherwise.\n\n### 8. Data protection\nThe application uses no cookies, no tracking services and no participant ID. For each ticket only the ticket number, draw time, check digit and item are stored, plus anonymous game events.\nFurther information can be found in the privacy policy.\n\n### 9. Contact\nFor questions or problems: {CONTACT}\n",
+  "items": [
+    {
+      "icon": "🤖",
+      "title": "AI in public administration",
+      "text": "Artificial intelligence can summarise texts, transcribe dictation, draft documents or answer questions from citizens. It supports – the decision remains with people.",
+      "example_title": "What does this mean for my work?",
+      "example": "AI can take over routine work, e.g. draft minutes or research. Only use the AI tools approved by your organisation for this. Always check the results!",
+      "question": "Who is responsible for a text created with AI?",
+      "options": [
+        "The AI",
+        "The software vendor",
+        "The person who uses the text"
+      ],
+      "correct": 2,
+      "explanation": "AI is a tool. Whoever adopts, forwards or signs a text created with AI is responsible for its content and accuracy – just as with a text they wrote themselves.",
+      "tip": "AI answers can sound plausible and still be wrong – double-check the facts."
+    },
+    {
+      "icon": "🎣",
+      "title": "Recognising phishing e-mails",
+      "text": "Phishing e-mails try to make you click a link, open an attachment or enter your credentials. They often look deceptively genuine, use well-known logos and create pressure: “Your mailbox will be blocked today!”\n\nTypical warning signs are artificial time pressure, unusual sender addresses, impersonal greetings, spelling mistakes, unexpected attachments and links whose target does not match the supposed sender.",
+      "example": "An e-mail “from IT” asks you to “verify” your password via a link. If you hover over the link, it does not show your organisation’s address but something like “login-administration-secure.xyz”.",
+      "question": "Which feature is a typical warning sign of phishing?",
+      "options": [
+        "The e-mail comes from a known address and contains expected content",
+        "An invitation appears in your work calendar",
+        "Strong time pressure: “Your account will be blocked in 24 hours!”"
+      ],
+      "correct": 2,
+      "explanation": "Artificial time pressure is a classic trick: people in a hurry check less carefully. If in doubt, do not click – ask IT via a known channel (phone number from the intranet).",
+      "tip": "Hover over a link – do NOT click – and check the actual target address at the bottom of the window. Report suspicious e-mails to IT."
+    },
+    {
+      "icon": "🔑",
+      "title": "Secure passwords",
+      "text": "A good password is above all long. A passphrase of several random words is much harder to crack than a short, complicated password – and easier to remember.\n\nJust as important: a separate password for every service. If one service is hacked, attackers automatically try the stolen credentials on many other services (“credential stuffing”).",
+      "example": "An employee uses the same password for several online services. One of them is hacked. Attackers use the stolen credentials to log in successfully to other services.",
+      "question": "Why should you use a separate password for every online service?",
+      "options": [
+        "So that the passwords are easier to remember.",
+        "So that attackers cannot access other accounts with one stolen password.",
+        "So that passwords do not have to be changed regularly."
+      ],
+      "correct": 1,
+      "explanation": "Attackers automatically try stolen credentials on many other services (\"credential stuffing\"). With a separate password per service, the damage stays limited to the one hacked account.",
+      "tip": "Use a password manager – at work only the approved one. Never pass on passwords, not even to “IT” on the phone."
+    },
+    {
+      "icon": "📲",
+      "title": "Two-factor authentication",
+      "text": "With two-factor authentication (2FA) you need two different things to log in: something you know (password) and something you have (e.g. smartphone app, security key) or something you are (fingerprint).\n\nEven if your password is stolen, an attacker cannot get in without the second factor. Beware: attackers therefore try to obtain your confirmation code by phone or e-mail.",
+      "example": "You receive a push notification “Confirm sign-in?” although you are not signing in at all. This means someone probably knows your password! Decline, change your password, inform IT.",
+      "question": "What should you do if you receive a 2FA request you did not trigger?",
+      "options": [
+        "Confirm it so the notification disappears",
+        "Decline it, change your password and inform IT",
+        "Ignore it – it is surely just a glitch"
+      ],
+      "correct": 1,
+      "explanation": "An unexpected request is an alarm signal: your password is probably known. By declining, the second factor stops the attacker – now change your password quickly.",
+      "tip": "Consistently enable two-factor authentication wherever it is offered – at work and at home."
+    },
+    {
+      "icon": "🎭",
+      "title": "Social engineering",
+      "text": "Social engineering attacks people rather than technology. Criminals exploit helpfulness, respect for authority, curiosity or fear – by phone, e-mail, on social networks or even in person at reception.\n\nAttackers often gather information from organisation charts, websites or profiles beforehand to appear credible.",
+      "example": "A friendly person asks you to quickly open the door for them after office hours – \"the boss is already waiting\".",
+      "question": "What is the best reaction to an unusual request that uses pressure or authority?",
+      "options": [
+        "Help immediately so as not to annoy anyone",
+        "Ignore the request and tell no one",
+        "Check back via a known, independent channel"
+      ],
+      "correct": 2,
+      "explanation": "Checking back via an independent channel (known phone number, in person) exposes almost every social engineering attempt. Good colleagues will never hold a check against you.",
+      "tip": "Stay polite but alert: speak to unknown persons in non-public office areas or outside office hours. Ask why they are there and, if in doubt, inform the responsible office."
+    },
+    {
+      "icon": "🎅",
+      "title": "St Nicholas special: USB sticks and dangerous gifts",
+      "text": "A USB stick you found, a promotional gift with a charging cable or a “free” memory stick at a trade fair: such gifts can contain malware. Some devices look like USB sticks but present themselves to the computer as a keyboard and type commands within seconds.\n\nAttackers deliberately leave prepared sticks in car parks or corridors – hoping that curiosity wins.",
+      "example": "A USB stick labelled “Salaries 2026 – confidential” lies in the car park. Exactly this curiosity is the bait.",
+      "question": "You find a USB stick in the car park. What do you do?",
+      "options": [
+        "Do not plug it in – hand it in to IT",
+        "Plug it into your work PC to find the owner",
+        "Plug it into your private laptop – that doesn’t matter"
+      ],
+      "correct": 0,
+      "explanation": "Unknown storage devices never belong in a computer – neither at work nor at home. IT can check or destroy them safely.",
+      "tip": "When charging, too: avoid public USB charging stations and gifted cables – better use your own power adapter at a socket."
+    },
+    {
+      "icon": "🔒",
+      "title": "Ransomware",
+      "text": "Ransomware is extortion software: it encrypts data and demands a ransom for decryption. Criminals often also steal the data and threaten to publish it.\n\nThe entry point is often phishing e-mails, insecure remote access or missing security updates. For public authorities an attack can mean that citizen services fail for days or weeks.",
+      "example": "Suddenly files on the network drive can no longer be opened, their extensions have strangely changed and a text file with payment instructions sits on the desktop.",
+      "question": "What is the most important first step if you suspect a ransomware infection?",
+      "options": [
+        "Pay the ransom quickly to avoid damage",
+        "Disconnect network connections/Wi-Fi and inform IT immediately",
+        "Restart the computer and keep working"
+      ],
+      "correct": 1,
+      "explanation": "Disconnecting (pull the network cable, switch off Wi-Fi) limits the spread. Then inform IT or the emergency contact immediately. Do not simply switch off or restart unless IT says otherwise – traces may be important.",
+      "tip": "Keep a printed copy of the emergency numbers or the instructions for reporting security incidents at your workplace. In an emergency, this information must be available even without access to your PC."
+    },
+    {
+      "icon": "✉️",
+      "title": "E-mail security",
+      "text": "E-mail is the most important gateway for attacks. Sender names are easy to fake; often only \"John Doe\" is displayed while the actual address is completely different.\n\nPassword-protected archives (zip files) are particularly dangerous. The virus scanner cannot look inside!",
+      "example": "A reply to a genuine, older e-mail conversation suddenly contains a ZIP archive with the note “Password: 2026”. The conversation was previously stolen from a partner.",
+      "question": "An Office document from an e-mail asks you to “enable content” or allow macros. What do you do?",
+      "options": [
+        "Enable macros, otherwise you can’t see anything",
+        "Forward the document to all colleagues so they can check it",
+        "Do not enable them and report the e-mail to IT"
+      ],
+      "correct": 2,
+      "explanation": "Being asked to enable macros is a classic sign of malware. Genuine documents hardly ever need this.",
+      "tip": "Always display the full sender address in your mail program – not just the name."
+    },
+    {
+      "icon": "🔳",
+      "title": "QR code fraud (“quishing”)",
+      "text": "QR codes are practical – and popular with fraudsters. You cannot see where they lead. Fake codes are stuck over genuine ones, for example on parking meters or charging stations, or sent in phishing e-mails because mail filters check images less well than links.\n\nThe goal: harvesting credentials or payment data.",
+      "example": "A sticker on the parking meter says “Pay conveniently by app” with a QR code. It leads to a fake payment page that collects your credit card details.",
+      "question": "How can you best tell whether a QR code is safe?",
+      "options": [
+        "By the colour and size of the QR code",
+        "By the target address shown before opening – and whether the code looks stuck on",
+        "QR codes are always safe"
+      ],
+      "correct": 1,
+      "explanation": "Most camera apps show the target address before opening. If it does not match the provider or the code looks stuck on, rather open the official app or website directly.",
+      "tip": "Do not react at all to QR codes in e-mails that ask you to sign in – that is almost always phishing."
+    },
+    {
+      "icon": "🤖",
+      "title": "Artificial intelligence and deepfakes",
+      "text": "AI can create deceptively real texts, voices and videos. Fraudsters use this to imitate managers on the phone, stage fake video conferences or write perfectly worded phishing e-mails without spelling mistakes.\n\nWhen you use AI yourself: never enter personal or confidential data into public, non-approved AI tools.",
+      "example": "“Your director” calls – the voice sounds real – and urgently asks you to approve a payment or send confidential documents. The number is withheld.",
+      "question": "How do you best protect yourself against a deepfake call from “your manager”?",
+      "options": [
+        "Call back on a known number or ask in person",
+        "Listen carefully to the voice – you can always hear deepfakes",
+        "Act immediately, managers have priority"
+      ],
+      "correct": 0,
+      "explanation": "Good deepfakes are almost impossible to detect. A call-back via a known channel or an agreed four-eyes principle protects reliably.",
+      "tip": "Unusual requests with time pressure and secrecy (“don’t tell anyone”) are always an alarm signal – however real the voice sounds."
+    },
+    {
+      "icon": "☁️",
+      "title": "Cloud storage – convenient, but not without risk",
+      "text": "Cloud services such as Google Drive, Dropbox or OneDrive make it possible to store files online and share them easily with others.\n\nBut not every cloud storage service is suitable for work. Incorrectly configured sharing can give unauthorised persons access to confidential documents.\n\nAnother risk is malware: when files are exchanged via external cloud storage, important security measures such as virus scanning at the e-mail gateway can be bypassed. This makes it easier for malware to enter the organisation's network.",
+      "example": "An employee receives a link to a file in a cloud storage service. He downloads the supposed invoice and opens it. In fact, the file contains malware that was not checked by the virus scanner at the e-mail gateway.",
+      "question": "Why can external cloud storage be a security risk?",
+      "options": [
+        "Because cloud storage never encrypts files",
+        "Because important security checks can be bypassed when exchanging files",
+        "Because files in cloud storage are automatically publicly accessible"
+      ],
+      "correct": 1,
+      "explanation": "Files that arrive via a cloud link instead of an e-mail attachment do not pass the virus check at the e-mail gateway. In addition, incorrectly configured sharing can expose confidential documents to unauthorised persons.",
+      "tip": "Only use approved cloud services for work files. Do not open unexpected cloud links and do not download unknown files. Files from cloud storage can also contain malware."
+    },
+    {
+      "icon": "📶",
+      "title": "Public Wi-Fi",
+      "text": "Free Wi-Fi in cafés, hotels or stations is convenient but not always trustworthy. Attackers can set up fake hotspots with genuine-sounding names (“Hotel_Guest_Free”) and read or redirect traffic.\n\nHTTPS protects the content, but open networks remain a risk – especially for work devices.",
+      "example": "The hotel has two networks: “Hotel-Guests” and “Hotel-Guests-5G-FREE”. The second one was set up by an attacker in the room next door.",
+      "question": "How do you work most securely with your work device while travelling?",
+      "options": [
+        "With any open Wi-Fi, as long as it’s fast",
+        "Via the work VPN or the mobile hotspot of your work phone",
+        "In open Wi-Fi, but only at night"
+      ],
+      "correct": 1,
+      "explanation": "The work VPN encrypts all traffic right into your organisation’s network. Your own mobile hotspot is a good alternative to unknown Wi-Fi.",
+      "tip": "Check carefully before connecting to an unknown Wi-Fi network."
+    },
+    {
+      "icon": "🔄",
+      "title": "Security updates",
+      "text": "Updates close security vulnerabilities that are often already being actively exploited. Sometimes only hours pass between the release of an update and the first attacks, because attackers analyse updates and look for unpatched systems.\n\nAt work, IT handles updates centrally – your job is not to postpone restarts forever.",
+      "example": "For two weeks the work PC has been showing “Restart required to complete updates” – and is only put to sleep every evening.",
+      "question": "What is the best way to deal with update notifications?",
+      "options": [
+        "Restart or install updates promptly",
+        "Switch off updates, they are just annoying",
+        "Only update when something breaks"
+      ],
+      "correct": 0,
+      "explanation": "Many attacks exploit long-known vulnerabilities for which updates already exist. Updating promptly closes the door before anyone walks through it.",
+      "tip": "Privately too: enable automatic updates for smartphone, router, browser and apps. Replace devices that no longer receive updates (old routers!)."
+    },
+    {
+      "icon": "📱",
+      "title": "Smartphone security",
+      "text": "Smartphones often contain more sensitive data than a PC: e-mails, photos, chats, access codes. A secure screen lock, current updates and apps only from official stores are the basis.\n\nPay attention to app permissions: does a torch app really need access to contacts and location?",
+      "example": "A text message says “Your parcel is waiting – install our tracking app” with a download link outside the app store.",
+      "question": "What is a warning sign with a new app?",
+      "options": [
+        "The app comes from the official app store",
+        "The app has many genuine reviews",
+        "The app requests permissions that are not needed for its function"
+      ],
+      "correct": 2,
+      "explanation": "Excessive permissions indicate data harvesting or malware. Install apps only from official stores and check permissions regularly.",
+      "tip": "Report the loss of a work phone to IT immediately!"
+    },
+    {
+      "icon": "🔐",
+      "title": "Encryption and HTTPS",
+      "text": "HTTPS encrypts the connection between your browser and a website, so nobody can read along or change content on the way. You can recognise it by “https://” in the address bar.\n\nBut beware: HTTPS only means the connection is encrypted – not that the website is trustworthy. Fraudsters use HTTPS too.",
+      "example": "The page “https://bank-security-check.info” shows a padlock symbol – and is still a phishing page.",
+      "question": "What does the padlock symbol or “https://” in the browser guarantee?",
+      "options": [
+        "That the website is reputable and verified",
+        "That the connection to the displayed address is encrypted",
+        "That the website is free of viruses"
+      ],
+      "correct": 1,
+      "explanation": "HTTPS protects the transport – whether the operator is trustworthy you must check yourself using the address.",
+      "tip": "Open sensitive sites (bank, government portals) via a bookmark or by typing the known address – not via links in e-mails."
+    },
+    {
+      "icon": "🕸️",
+      "title": "Fake websites",
+      "text": "Fake websites imitate banks, online shops or government portals down to the last detail. Often only the address differs minimally: a swapped letter, a different ending or an extra hyphen.\n\nFake shops lure with extremely low prices and demand payment in advance.",
+      "example": "“arnazon.com” instead of “amazon.com” – at first glance the “rn” looks like an “m”.",
+      "question": "How can you most reliably recognise a fake website?",
+      "options": [
+        "By the exact domain in the address bar",
+        "By the professional design",
+        "By the presence of a legal notice"
+      ],
+      "correct": 0,
+      "explanation": "Design and legal notices are easy to copy. What counts is the domain directly before the ending (.com, .eu …) – it must match exactly.",
+      "tip": "With unknown shops, check consumer-protection fake-shop lists and never pay strangers in advance."
+    },
+    {
+      "icon": "🏠",
+      "title": "Working from home securely",
+      "text": "When working from home, the same security rules apply as in the office – just without reception and colleagues who notice unusual things. Lock your screen, do not hold confidential conversations next to smart speakers and store documents securely.\n\nWork devices are for work – not for the children’s homework or private downloads.",
+      "example": "During a video conference involving personal data, visitors are sitting on the sofa in the same room with a clear view of the screen.",
+      "question": "What is part of working securely from home?",
+      "options": [
+        "Making the work device available to the family",
+        "Locking the screen and protecting confidential content from others’ eyes",
+        "Simply throwing print-outs into the paper recycling"
+      ],
+      "correct": 1,
+      "explanation": "Work devices remain for work, the screen is locked when you leave, and confidential print-outs are shredded in line with data protection or brought back to the office.",
+      "tip": "Secure your home Wi-Fi with WPA2/WPA3 and a strong password, and change your router’s default password."
+    },
+    {
+      "icon": "🪪",
+      "title": "Identity theft",
+      "text": "In identity theft, criminals use personal data to conclude contracts, order goods or open accounts in someone else’s name. The basis is often data leaks, phishing or information shared too freely on social networks.\n\nCopies of ID cards are particularly valuable to fraudsters.",
+      "example": "For a supposed “flat viewing” you are asked to send a copy of your ID card in advance – the landlord is never reachable.",
+      "question": "What helps most against identity theft?",
+      "options": [
+        "Sending ID copies generously when asked",
+        "Being sparing with personal data and redacting or marking ID copies",
+        "Using the same password everywhere so you can remember it"
+      ],
+      "correct": 1,
+      "explanation": "The less data is in circulation, the harder misuse becomes. Provide ID copies only when necessary, redact unneeded data and mark them with purpose and date (“copy for … on …”).",
+      "tip": "Use a reputable data-breach checker to see whether your e-mail address appears in known data leaks."
+    },
+    {
+      "icon": "💾",
+      "title": "Backups",
+      "text": "A backup is your insurance against data loss through defects, theft or ransomware. An offline copy is particularly important – one that is not permanently connected to your devices and is ideally stored off-site.\n\nNo backup? No sympathy!",
+      "example": "The only backup of the family photos is on an external hard drive that is permanently connected to the PC. A ransomware attack encrypts both the photos and the backup.",
+      "question": "Why should a backup be kept offline wherever possible?",
+      "options": [
+        "Because it makes the backup faster",
+        "Because malware cannot directly encrypt a backup that is not connected",
+        "Because offline backups do not need any storage space"
+      ],
+      "correct": 1,
+      "explanation": "Ransomware encrypts everything it can reach via the PC or the network – including permanently connected backups. A copy kept separately remains untouched.",
+      "tip": "Save work files on the designated network drives or in the electronic file system. Files that are only stored locally on the PC may not be backed up and can be lost for good if the device fails."
+    },
+    {
+      "icon": "🏛️",
+      "title": "Cyberattacks on public authorities",
+      "text": "Municipalities and district offices are repeatedly targeted by cyberattacks. The consequences range from days of outages at vehicle registration and citizens’ offices to the publication of sensitive data. In Germany, a district even declared a state of disaster for the first time because of a cyberattack in 2021.\n\nAttackers aim for the weakest point – often that is a single click.",
+      "example": "After an attack, citizens cannot register vehicles for weeks, social benefits are delayed and staff go back to pen and paper.",
+      "question": "Why are public authorities in particular an attractive target?",
+      "options": [
+        "Because authorities have no IT",
+        "Because they hold no important data",
+        "Because they manage a lot of sensitive data and outages create great pressure"
+      ],
+      "correct": 2,
+      "explanation": "Authorities manage a lot of sensitive data and provide indispensable services. Exactly this pressure makes them interesting for extortionists – and makes every single one of us an important part of the defence.",
+      "tip": "Better to report once too often: a suspicion reported early can stop an entire attack."
+    },
+    {
+      "icon": "🥋",
+      "title": "Digital self-defence",
+      "text": "Digital self-defence means consciously deciding which data you reveal and protecting your accounts well. This includes sparse profiles on social networks, secure privacy settings, strong passwords with 2FA and a healthy distrust of offers that are too good to be true.\n\nThe good news: just a few habits make you a much harder target.",
+      "example": "The social media profile shows date of birth, the pet’s name, employer and holiday dates – ideal ingredients for password guessing, social engineering and burglars.",
+      "question": "Which habit strengthens your digital self-defence the most?",
+      "options": [
+        "Sharing as many personal details publicly as possible",
+        "Protecting accounts with 2FA and regularly checking privacy settings",
+        "Allowing every app request immediately"
+      ],
+      "correct": 1,
+      "explanation": "2FA and sparse privacy settings take away attackers’ most important tools: stolen passwords and freely available personal information.",
+      "tip": "Take 15 minutes this week for a “privacy check” of your most important accounts."
+    },
+    {
+      "icon": "☎️",
+      "title": "Fraudulent phone calls",
+      "text": "Phone fraud (“vishing”) works alarmingly well: supposed tech-support staff, fake police officers or “the bank” call. The displayed number can be faked (“caller ID spoofing”) – even an emergency number can appear on the display.\n\nThe aim is usually to get you to install remote-access software, hand over codes or make transfers.",
+      "example": "“IT support” calls: “We can see a virus on your PC. Please quickly install this remote maintenance program, then we’ll fix it.”",
+      "question": "A caller claims to be IT support and wants remote access to your PC. What do you do?",
+      "options": [
+        "Hang up and contact IT via the known internal number",
+        "Allow access, IT will know what it’s doing",
+        "Tell the caller your password to speed things up"
+      ],
+      "correct": 0,
+      "explanation": "Reputable organisations never ask unsolicited for remote access, passwords or codes on the phone. Hanging up is not rude but right – then call back yourself on a known number.",
+      "tip": "The police never call from an emergency number. If in doubt: hang up and dial the known number yourself."
+    },
+    {
+      "icon": "🚨",
+      "title": "What to do in a security incident",
+      "text": "Mistakes happen – what matters is reacting quickly. Anyone who has clicked a phishing link or entered credentials should report it immediately. Every minute counts so that IT can block passwords and limit damage.\n\nA good security culture does not punish reports – it is grateful for them.",
+      "example": "After clicking, you notice that the sign-in page looked strange and you entered your password there.",
+      "question": "You accidentally entered your credentials on a phishing page. What is right?",
+      "options": [
+        "Say nothing – probably nothing has happened",
+        "Wait and see whether anything unusual happens",
+        "Inform IT immediately and change your password (or have it changed)"
+      ],
+      "correct": 2,
+      "explanation": "Reporting quickly is the most important contribution to limiting damage. IT can block access, secure traces and warn others. Nobody needs to be ashamed of it.",
+      "tip": "Remember the three steps: stay calm – disconnect if you suspect malware – report immediately (instructions for reporting security incidents)."
+    },
+    {
+      "icon": "⭐",
+      "title": "Cybersecurity Christmas finale",
+      "text": "You made it! You have worked your way through phishing, passwords, ransomware, deepfakes and much more. The most important insight: cybersecurity is not purely an IT topic. It is created by many small, right decisions made by people – every day.\n\nStay alert, ask if in doubt, report incidents quickly: this makes you the strongest firewall of your organisation.",
+      "example": "A single attentive employee who reports a suspicious e-mail can prevent an attack on the entire authority.",
+      "question": "Who is the most important line of defence against cyberattacks?",
+      "options": [
+        "Only the IT department",
+        "All of us together – through attentive behaviour",
+        "The virus scanner alone"
+      ],
+      "correct": 1,
+      "explanation": "Technology is important, but attackers target people. If everyone thinks along and reports, the whole organisation becomes safer. Merry Christmas! 🎄",
+      "tip": "Share your knowledge: tell family and friends about one tip from this calendar – so Christmas becomes a little safer for everyone."
+    }
+  ]
+}

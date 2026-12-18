@@ -1,0 +1,19 @@
+/* Theme „advent“ – Türchen, die sich dreidimensional öffnen. Farben folgen der Konfiguration. */
+.theme-advent .tile .tile-face{border:1px solid rgba(255,255,255,.14)}
+.theme-advent .tile.v0 .tile-face{background:linear-gradient(150deg,#c8323f,#7d1420)}
+.theme-advent .tile.v1 .tile-face{background:linear-gradient(150deg,#23805a,#0f4229)}
+.theme-advent .tile.v2 .tile-face{background:linear-gradient(150deg,#2f5ba3,#152c57)}
+.theme-advent .tile.v3 .tile-face{background:linear-gradient(150deg,#9c6a22,#55360a)}
+/* Ornamente: gestrichelter Innenrand, goldener Türknauf, dezentes Glanzlicht */
+.theme-advent .tile-face::before{content:"";position:absolute;inset:8px;border-radius:inherit;border:1.5px dashed color-mix(in srgb,var(--accent) 55%,transparent);pointer-events:none}
+.theme-advent .shape-hexagon .tile-face::before,.theme-advent .shape-ticket .tile-face::before,.theme-advent .shape-cookie .tile-face::before{display:none}
+.theme-advent .shape-cookie .knob{display:none}
+.theme-advent .tile-face::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.18),transparent 40%);pointer-events:none}
+.theme-advent .tile .knob{position:absolute;right:12px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+.theme-advent .shape-circle .knob,.theme-advent .shape-egg .knob,.theme-advent .shape-hexagon .knob{right:16%}
+/* Öffnen: 1. Aufladen (Leuchten)  2. Tür schwingt auf  3. warmes Licht */
+.theme-advent .tile.is-charging .tile-face{animation:adventCharge .5s ease-in forwards}
+.theme-advent .tile.is-opening .tile-face{transform:rotateY(-108deg);box-shadow:-10px 8px 18px rgba(0,0,0,.4)}
+.theme-advent .tile.is-opening .tile-inside{animation:adventWarm .9s ease-out}
+@keyframes adventCharge{to{box-shadow:0 0 0 3px var(--accent),0 0 42px var(--accent);filter:brightness(1.25)}}
+@keyframes adventWarm{0%{box-shadow:inset 0 0 60px #fff6c2,0 0 50px var(--accent)}100%{box-shadow:inset 0 0 30px rgba(0,0,0,.35)}}

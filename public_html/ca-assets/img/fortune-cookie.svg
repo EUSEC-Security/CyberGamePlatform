@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <!-- Glückskeks, rein vektoriell (keine Fremdbilder): Teigstruktur und Poren per Rauschfilter, Licht von links oben. -->
+  <defs>
+    <filter id="dough" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <!-- großflächige Bräunungsflecken -->
+      <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="11" result="big"/>
+      <feColorMatrix in="big" type="matrix" values="0 0 0 0 .66  0 0 0 0 .42  0 0 0 0 .14  1.1 0 0 0 -.55" result="blot"/>
+      <feComposite in="blot" in2="SourceGraphic" operator="atop" result="base"/>
+      <feMerge result="b2"><feMergeNode in="SourceGraphic"/><feMergeNode in="base"/></feMerge>
+      <!-- feines Relief -->
+      <feTurbulence type="fractalNoise" baseFrequency="1.15" numOctaves="2" seed="7" result="n"/>
+      <feDiffuseLighting in="n" surfaceScale=".55" diffuseConstant="1.1" lighting-color="#fff" result="lit">
+        <feDistantLight azimuth="225" elevation="60"/>
+      </feDiffuseLighting>
+      <feComposite in="b2" in2="lit" operator="arithmetic" k1=".32" k2=".72" result="tex"/>
+      <!-- Poren: vereinzelte kleine Vertiefungen -->
+      <feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="1" seed="4" result="p"/>
+      <feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  26 0 0 0 -17.9" result="pa"/>
+      <feFlood flood-color="#8c5218" flood-opacity=".5"/>
+      <feComposite in2="pa" operator="in" result="pores"/>
+      <feOffset in="pores" dx=".6" dy=".6" result="pl"/>
+      <feFlood flood-color="#fff4d6" flood-opacity=".5"/>
+      <feComposite in2="pl" operator="in" result="porehl"/>
+      <feMerge result="m"><feMergeNode in="tex"/><feMergeNode in="porehl"/><feMergeNode in="pores"/></feMerge>
+      <!-- gebräunte Ränder -->
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="ab"/>
+      <feComponentTransfer in="ab" result="edge"><feFuncA type="table" tableValues="1 .35 0 0 0"/></feComponentTransfer>
+      <feFlood flood-color="#a8651f" flood-opacity=".8"/>
+      <feComposite in2="edge" operator="in" result="rim"/>
+      <feMerge result="m2"><feMergeNode in="m"/><feMergeNode in="rim"/></feMerge>
+      <feComposite in="m2" in2="SourceAlpha" operator="in"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="b3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+    <linearGradient id="gL" x1="0" y1=".3" x2="1" y2=".55">
+      <stop offset="0" stop-color="#d6a45c"/><stop offset=".22" stop-color="#ecc888"/><stop offset=".45" stop-color="#f6dca4"/><stop offset=".75" stop-color="#ebc684"/><stop offset=".92" stop-color="#d8a862"/><stop offset="1" stop-color="#e8c486"/>
+    </linearGradient>
+    <linearGradient id="gR" x1="0" y1=".4" x2="1" y2=".6">
+      <stop offset="0" stop-color="#c99350"/><stop offset=".3" stop-color="#e6bf7c"/><stop offset=".6" stop-color="#f2d499"/><stop offset=".85" stop-color="#e2b672"/><stop offset="1" stop-color="#c58a40"/>
+    </linearGradient>
+    <linearGradient id="gU" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9a660"/><stop offset="1" stop-color="#b97b33"/>
+    </linearGradient>
+    <linearGradient id="gV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5c3209" stop-opacity=".9"/><stop offset=".35" stop-color="#8f5520" stop-opacity=".55"/><stop offset="1" stop-color="#c9924c" stop-opacity="0"/>
+    </linearGradient>
+    <path id="pL" d="M114 15C94 16 70 34 50 66C34 92 20 120 18 132C17 140 26 141 40 138C64 132 92 128 114 136C112 104 113 62 121 26Q125 14 114 15Z"/>
+    <path id="pR" d="M117 30C140 12 194 22 218 70C230 96 228 128 214 146C206 156 196 154 188 145C176 132 160 128 140 132C130 134 120 136 112 138C110 100 110 62 117 30Z"/>
+    <clipPath id="cL"><use href="#pL"/></clipPath>
+    <clipPath id="cR"><use href="#pR"/></clipPath>
+  </defs>
+
+  <!-- Schlagschatten auf der Unterlage -->
+  <path d="M22 138C60 128 110 132 140 136C170 140 196 156 214 150C226 146 230 156 200 162C150 170 60 160 22 150Z" fill="#000" opacity=".42" filter="url(#soft)"/>
+
+  <!-- rechter Flügel (hinten) -->
+  <g filter="url(#dough)">
+    <use href="#pR" fill="url(#gR)"/>
+    <!-- sichtbare Innenseite unten rechts -->
+    <path d="M224 116C222 132 219 140 214 146C206 156 196 154 188 145C200 148 210 140 217 129C220 124 222 120 224 116Z" fill="url(#gU)"/>
+  </g>
+  <g clip-path="url(#cR)">
+    <!-- Wölbung: Licht oben, Schatten zur Falte und nach unten -->
+    <ellipse cx="178" cy="55" rx="46" ry="30" fill="#fff3d2" opacity=".28" filter="url(#b6)"/>
+    <path d="M117 30C111 66 110 100 112 138C130 136 146 132 162 130C150 98 134 60 117 30Z" fill="url(#gV)"/>
+    <path d="M150 140C172 134 196 150 214 146C224 132 228 112 226 96" stroke="#8a4f14" stroke-width="10" fill="none" opacity=".22" filter="url(#b6)"/>
+  </g>
+
+  <!-- Öffnung zwischen den Flügeln -->
+  <path d="M104 137C118 130 140 128 160 131C150 138 132 142 116 141Z" fill="#4a2606" opacity=".85" filter="url(#b3)"/>
+  <!-- linker Flügel (vorne) -->
+  <g filter="url(#dough)"><use href="#pL" fill="url(#gL)"/></g>
+  <g clip-path="url(#cL)">
+    <ellipse cx="78" cy="60" rx="44" ry="26" fill="#fff6dc" opacity=".3" filter="url(#b6)"/>
+    <!-- abgerundete Kante zur Falte: Lichtkante + Schatten darunter -->
+    <path d="M122 20C114 60 112 100 114 136" stroke="#fff1c8" stroke-width="2.5" fill="none" opacity=".7" filter="url(#b3)"/>
+    <path d="M116 26C107 64 106 102 108 136" stroke="#9b5d1c" stroke-width="8" fill="none" opacity=".22" filter="url(#b6)"/>
+    <path d="M18 134C40 140 70 130 114 136" stroke="#7d4612" stroke-width="9" fill="none" opacity=".28" filter="url(#b6)"/>
+  </g>
+</svg>

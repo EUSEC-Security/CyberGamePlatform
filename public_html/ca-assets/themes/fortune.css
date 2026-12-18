@@ -1,0 +1,34 @@
+/* Theme „fortune“ – Glückskekse, die beim Öffnen in zwei Hälften zerbrechen und einen Zettel freigeben.
+   Empfohlene Form: 'cookie'. Farben der Kekse unabhängig von der Akzentfarbe. */
+.theme-fortune .tile .tile-face{background:transparent;box-shadow:none}
+.theme-fortune .tile .half{position:absolute;inset:0;-webkit-mask:var(--tile-mask);mask:var(--tile-mask);border-radius:var(--tile-radius);clip-path:var(--tile-clip);
+  transition:transform .8s cubic-bezier(.3,1.3,.5,1),opacity .8s}
+.theme-fortune .tile .half.l{clip-path:polygon(0 0,51% 0,47% 30%,53% 55%,48% 100%,0 100%)}
+.theme-fortune .tile .half.r{clip-path:polygon(51% 0,100% 0,100% 100%,48% 100%,53% 55%,47% 30%)}
+.theme-fortune .tile .half{background:radial-gradient(ellipse at 40% 30%,#ffe3a3,#e8b45a 55%,#b9782a 100%);box-shadow:inset 0 -8px 16px rgba(110,60,10,.35)}
+.theme-fortune .tile.v1 .half{background:radial-gradient(ellipse at 40% 30%,#ffe9b8,#eebd66 55%,#c0812f 100%)}
+.theme-fortune .tile.v2 .half{background:radial-gradient(ellipse at 40% 30%,#ffdc96,#dda24a 55%,#a9691f 100%)}
+.theme-fortune .tile-num{color:#5a3208;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.theme-fortune .tile-date,.theme-fortune .tile-state{color:#6b4214}
+.theme-fortune .tile-num,.theme-fortune .tile-date,.theme-fortune .tile-chip,.theme-fortune .tile-state{position:relative;z-index:1}
+.theme-fortune .tile-inside{background:linear-gradient(#fffdf5,#fff3d6);-webkit-mask:none;mask:none;border-radius:6px;inset:38% 8% 38% 8%;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.theme-fortune .tile-inside::after{content:"★ ★ ★";position:absolute;inset:0;display:grid;place-items:center;color:#c0392b;font-size:12px;letter-spacing:4px}
+.theme-fortune .tile.is-charging .half{animation:cookieShake .45s ease-in-out}
+.theme-fortune .tile.is-opening .half.l{transform:translateX(-22%) rotate(-16deg);opacity:.0}
+.theme-fortune .tile.is-opening .half.r{transform:translateX(22%) rotate(16deg);opacity:.0}
+.theme-fortune .tile.is-opening .tile-num,.theme-fortune .tile.is-opening .tile-date{opacity:0;transition:opacity .25s}
+.theme-fortune .tile.is-opening .tile-inside{animation:slip .7s cubic-bezier(.2,1.4,.4,1)}
+@keyframes cookieShake{25%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}75%{transform:rotate(-2deg)}}
+@keyframes slip{from{transform:scaleX(.2);opacity:0}}
+
+/* Form „Glückskeks“: die beiden Hälften zeigen das fotorealistische Keksbild und brechen an der Falte auseinander */
+.theme-fortune .shape-cookie .tile .half{background:url(../img/fortune-cookie.svg) center/contain no-repeat;box-shadow:none;-webkit-mask:none;mask:none}
+.theme-fortune .shape-cookie .tile .half.l{clip-path:polygon(0 0,51% 0,50% 25%,48.5% 60%,47.5% 100%,0 100%)}
+.theme-fortune .shape-cookie .tile .half.r{clip-path:polygon(51% 0,100% 0,100% 100%,47.5% 100%,48.5% 60%,50% 25%)}
+.theme-fortune .shape-cookie .tile .tile-face{background:none}
+.theme-fortune .shape-cookie .tile-num{position:absolute;z-index:2;color:#a3221a;text-shadow:none}
+.theme-fortune .shape-cookie .tile-date{position:absolute;z-index:2;color:rgba(255,255,255,.8)}
+.theme-fortune .shape-cookie .tile-chip,.theme-fortune .shape-cookie .tile-state{position:absolute;z-index:2}
+.theme-fortune .shape-cookie .tile-inside{inset:58% 26% 22% 26%}
+.theme-fortune .shape-cookie .tile.is-opening .half.l{transform:translate(-16%,6%) rotate(-14deg);opacity:0}
+.theme-fortune .shape-cookie .tile.is-opening .half.r{transform:translate(16%,6%) rotate(14deg);opacity:0}

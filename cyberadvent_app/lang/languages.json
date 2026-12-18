@@ -1,0 +1,166 @@
+{
+ "_info": "Register aller vorgesehenen Sprachen. Eine Sprache erscheint im Kalender, sobald die Datei <code>.json in diesem Ordner (oder im Ordner lang/ einer Institution) existiert. aliases: weitere Browser-Sprachcodes, die auf diese Sprache abgebildet werden.",
+ "default": "en",
+ "languages": {
+  "bg": {
+   "name": "Български",
+   "flag": "🇧🇬",
+   "aliases": []
+  },
+  "cs": {
+   "name": "Čeština",
+   "flag": "🇨🇿",
+   "aliases": []
+  },
+  "cnr": {
+   "name": "Crno Gorski",
+   "flag": "🇲🇪",
+   "aliases": [
+    "sr-me",
+    "sr-latn-me"
+   ]
+  },
+  "da": {
+   "name": "Dansk",
+   "flag": "🇩🇰",
+   "aliases": []
+  },
+  "de": {
+   "name": "Deutsch",
+   "flag": "🇩🇪",
+   "aliases": []
+  },
+  "et": {
+   "name": "Eesti",
+   "flag": "🇪🇪",
+   "aliases": []
+  },
+  "el": {
+   "name": "Ελληνικά",
+   "flag": "🇬🇷",
+   "aliases": [
+    "gr"
+   ]
+  },
+  "en": {
+   "name": "English",
+   "flag": "🇬🇧",
+   "aliases": []
+  },
+  "es": {
+   "name": "Español",
+   "flag": "🇪🇸",
+   "aliases": []
+  },
+  "fr": {
+   "name": "Français",
+   "flag": "🇫🇷",
+   "aliases": []
+  },
+  "hr": {
+   "name": "Hrvatski",
+   "flag": "🇭🇷",
+   "aliases": []
+  },
+  "is": {
+   "name": "Íslenska",
+   "flag": "🇮🇸",
+   "aliases": []
+  },
+  "it": {
+   "name": "Italiano",
+   "flag": "🇮🇹",
+   "aliases": []
+  },
+  "lv": {
+   "name": "Latviešu",
+   "flag": "🇱🇻",
+   "aliases": []
+  },
+  "lb": {
+   "name": "Lëtzebuergesch",
+   "flag": "🇱🇺",
+   "aliases": []
+  },
+  "lt": {
+   "name": "Lietuvių",
+   "flag": "🇱🇹",
+   "aliases": []
+  },
+  "mk": {
+   "name": "Македонски",
+   "flag": "🇲🇰",
+   "aliases": []
+  },
+  "hu": {
+   "name": "Magyar",
+   "flag": "🇭🇺",
+   "aliases": []
+  },
+  "mt": {
+   "name": "Malti",
+   "flag": "🇲🇹",
+   "aliases": []
+  },
+  "nl": {
+   "name": "Nederlands",
+   "flag": "🇳🇱",
+   "aliases": []
+  },
+  "no": {
+   "name": "Norsk",
+   "flag": "🇳🇴",
+   "aliases": [
+    "nb",
+    "nn"
+   ]
+  },
+  "pl": {
+   "name": "Polski",
+   "flag": "🇵🇱",
+   "aliases": []
+  },
+  "pt": {
+   "name": "Português",
+   "flag": "🇵🇹",
+   "aliases": []
+  },
+  "ro": {
+   "name": "Română",
+   "flag": "🇷🇴",
+   "aliases": []
+  },
+  "sq": {
+   "name": "Shqip",
+   "flag": "🇦🇱",
+   "aliases": [
+    "al"
+   ]
+  },
+  "sk": {
+   "name": "Slovenčina",
+   "flag": "🇸🇰",
+   "aliases": []
+  },
+  "sl": {
+   "name": "Slovenščina",
+   "flag": "🇸🇮",
+   "aliases": []
+  },
+  "fi": {
+   "name": "Suomi",
+   "flag": "🇫🇮",
+   "aliases": []
+  },
+  "sv": {
+   "name": "Svenska",
+   "flag": "🇸🇪",
+   "aliases": []
+  },
+  "tr": {
+   "name": "Türkçe",
+   "flag": "🇹🇷",
+   "aliases": []
+  }
+ }
+}
